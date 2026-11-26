@@ -1,0 +1,154 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1320 920" width="100%" height="100%" font-family="Arial, sans-serif">
+  <defs>
+    <marker id="arrowOpen" markerWidth="10" markerHeight="10" refX="9" refY="5" orient="auto">
+      <path d="M1,1 L9,5 L1,9" fill="none" stroke="#333" stroke-width="1.6"/>
+    </marker>
+    <marker id="arrowHollow" markerWidth="12" markerHeight="12" refX="11" refY="6" orient="auto">
+      <polygon points="1,1 11,6 1,11" fill="#fff" stroke="#222" stroke-width="1.8"/>
+    </marker>
+  </defs>
+  <rect width="1320" height="920" fill="#ffffff"/>
+  <!-- Frontera del sistema -->
+  <rect x="230" y="30" width="870" height="860" rx="8" fill="#fdfaf6" stroke="#4a2c18" stroke-width="2.5"/>
+  <rect x="230" y="30" width="870" height="38" rx="8" fill="#4a2c18"/>
+  <text x="665" y="55" fill="#ffffff" font-size="15" font-weight="bold" text-anchor="middle">Sistema Web CoffeeCol / Tantico Café (Frontera del Sistema · UML 2.5)</text>
+
+  <!-- Actor Visitante -->
+  <g transform="translate(85,150)">
+    <circle cx="25" cy="15" r="13" fill="#fff" stroke="#222" stroke-width="2.2"/>
+    <line x1="25" y1="28" x2="25" y2="62" stroke="#222" stroke-width="2.2"/>
+    <line x1="5" y1="40" x2="45" y2="40" stroke="#222" stroke-width="2.2"/>
+    <line x1="25" y1="62" x2="8" y2="88" stroke="#222" stroke-width="2.2"/>
+    <line x1="25" y1="62" x2="42" y2="88" stroke="#222" stroke-width="2.2"/>
+    <text x="25" y="106" font-size="13" font-weight="bold" text-anchor="middle">Visitante</text>
+    <text x="25" y="121" font-size="11" fill="#555" text-anchor="middle">(Actor Primario)</text>
+  </g>
+
+  <!-- Actor Cliente Registrado -->
+  <g transform="translate(85,465)">
+    <circle cx="25" cy="15" r="13" fill="#fff" stroke="#222" stroke-width="2.2"/>
+    <line x1="25" y1="28" x2="25" y2="62" stroke="#222" stroke-width="2.2"/>
+    <line x1="5" y1="40" x2="45" y2="40" stroke="#222" stroke-width="2.2"/>
+    <line x1="25" y1="62" x2="8" y2="88" stroke="#222" stroke-width="2.2"/>
+    <line x1="25" y1="62" x2="42" y2="88" stroke="#222" stroke-width="2.2"/>
+    <text x="25" y="106" font-size="13" font-weight="bold" text-anchor="middle">Cliente Registrado</text>
+    <text x="25" y="121" font-size="11" fill="#555" text-anchor="middle">(Actor Primario)</text>
+  </g>
+
+  <!-- Herencia Cliente Registrado -> Visitante -->
+  <line x1="110" y1="460" x2="110" y2="282" stroke="#222" stroke-width="2" marker-end="url(#arrowHollow)"/>
+  <text x="118" y="375" font-size="11" font-style="italic" fill="#222">Generalización (hereda)</text>
+
+  <!-- Actor Administrador -->
+  <g transform="translate(85,735)">
+    <circle cx="25" cy="15" r="13" fill="#fff" stroke="#222" stroke-width="2.2"/>
+    <line x1="25" y1="28" x2="25" y2="62" stroke="#222" stroke-width="2.2"/>
+    <line x1="5" y1="40" x2="45" y2="40" stroke="#222" stroke-width="2.2"/>
+    <line x1="25" y1="62" x2="8" y2="88" stroke="#222" stroke-width="2.2"/>
+    <line x1="25" y1="62" x2="42" y2="88" stroke="#222" stroke-width="2.2"/>
+    <text x="25" y="106" font-size="13" font-weight="bold" text-anchor="middle">Administrador</text>
+    <text x="25" y="121" font-size="11" fill="#555" text-anchor="middle">(Actor Primario)</text>
+  </g>
+
+  <!-- Actor Secundario Firebase Auth -->
+  <g transform="translate(1185,80)">
+    <rect x="-35" y="10" width="120" height="55" rx="6" fill="#eef4ff" stroke="#2b579a" stroke-width="2"/>
+    <text x="25" y="34" font-size="12" font-weight="bold" text-anchor="middle">&lt;&lt;Actor Secundario&gt;&gt;</text>
+    <text x="25" y="52" font-size="12" font-weight="bold" fill="#2b579a" text-anchor="middle">Firebase Auth</text>
+  </g>
+
+  <!-- Casos de Uso Visitante -->
+  <g>
+    <ellipse cx="430" cy="115" rx="145" ry="26" fill="#fff4e6" stroke="#b45309" stroke-width="1.8"/>
+    <text x="430" y="119" font-size="12" font-weight="bold" text-anchor="middle">CU-01 Autenticar usuario cliente</text>
+
+    <ellipse cx="430" cy="180" rx="155" ry="26" fill="#fff4e6" stroke="#b45309" stroke-width="1.8"/>
+    <text x="430" y="184" font-size="12" font-weight="bold" text-anchor="middle">CU-02 Explorar y filtrar catálogo de productos</text>
+
+    <ellipse cx="430" cy="245" rx="145" ry="26" fill="#fff4e6" stroke="#b45309" stroke-width="1.8"/>
+    <text x="430" y="249" font-size="12" font-weight="bold" text-anchor="middle">CU-04 Gestionar carrito de compras</text>
+
+    <ellipse cx="430" cy="310" rx="155" ry="26" fill="#fff4e6" stroke="#b45309" stroke-width="1.8"/>
+    <text x="430" y="314" font-size="12" font-weight="bold" text-anchor="middle">CU-08 Enviar solicitud de contacto comercial</text>
+  </g>
+
+  <!-- Casos de Uso Cliente Registrado -->
+  <g>
+    <ellipse cx="430" cy="395" rx="155" ry="34" fill="#e8f4fd" stroke="#1d4ed8" stroke-width="1.8"/>
+    <text x="430" y="390" font-size="12" font-weight="bold" text-anchor="middle">CU-03 Realizar checkout de pedido</text>
+    <text x="430" y="408" font-size="10.5" fill="#1e3a8a" text-anchor="middle">[PE-02: Ingreso de cupón Tantico]</text>
+
+    <ellipse cx="430" cy="475" rx="155" ry="26" fill="#e8f4fd" stroke="#1d4ed8" stroke-width="1.8"/>
+    <text x="430" y="479" font-size="12" font-weight="bold" text-anchor="middle">CU-05 Canjear recompensa de fidelización</text>
+
+    <ellipse cx="430" cy="555" rx="155" ry="34" fill="#e8f4fd" stroke="#1d4ed8" stroke-width="1.8"/>
+    <text x="430" y="550" font-size="12" font-weight="bold" text-anchor="middle">CU-06 Consultar perfil, historial y puntos</text>
+    <text x="430" y="568" font-size="10.5" fill="#1e3a8a" text-anchor="middle">[PE-01: Mes de cumpleaños activo]</text>
+
+    <ellipse cx="430" cy="635" rx="162" ry="26" fill="#e8f4fd" stroke="#1d4ed8" stroke-width="1.8"/>
+    <text x="430" y="639" font-size="12" font-weight="bold" text-anchor="middle">CU-07 Gestionar direcciones y productos favoritos</text>
+  </g>
+
+  <!-- Casos de Uso Include y Extend -->
+  <g>
+    <ellipse cx="905" cy="345" rx="165" ry="28" fill="#f3e8ff" stroke="#6d28d9" stroke-width="1.8"/>
+    <text x="905" y="342" font-size="11.5" font-weight="bold" text-anchor="middle">CU-13 Verificar sesión y recalcular</text>
+    <text x="905" y="357" font-size="11.5" font-weight="bold" text-anchor="middle">total de orden en servidor</text>
+
+    <ellipse cx="905" cy="435" rx="165" ry="28" fill="#dcfce7" stroke="#15803d" stroke-width="1.8"/>
+    <text x="905" y="439" font-size="11.5" font-weight="bold" text-anchor="middle">CU-15 Aplicar cupón de recompensa en pedido</text>
+
+    <ellipse cx="905" cy="555" rx="165" ry="28" fill="#dcfce7" stroke="#15803d" stroke-width="1.8"/>
+    <text x="905" y="559" font-size="11.5" font-weight="bold" text-anchor="middle">CU-14 Reclamar bono anual de cumpleaños</text>
+  </g>
+
+  <!-- Casos de Uso Administrador -->
+  <g>
+    <ellipse cx="430" cy="715" rx="162" ry="26" fill="#fee2e2" stroke="#b91c1c" stroke-width="1.8"/>
+    <text x="430" y="719" font-size="12" font-weight="bold" text-anchor="middle">CU-10 Gestionar catálogo de productos y anuncios</text>
+
+    <ellipse cx="430" cy="780" rx="162" ry="26" fill="#fee2e2" stroke="#b91c1c" stroke-width="1.8"/>
+    <text x="430" y="784" font-size="12" font-weight="bold" text-anchor="middle">CU-11 Gestionar estado de pedidos y clientes</text>
+
+    <ellipse cx="430" cy="845" rx="162" ry="26" fill="#fee2e2" stroke="#b91c1c" stroke-width="1.8"/>
+    <text x="430" y="849" font-size="12" font-weight="bold" text-anchor="middle">CU-12 Consultar y exportar reportes analíticos</text>
+
+    <ellipse cx="905" cy="755" rx="160" ry="28" fill="#f3e8ff" stroke="#6d28d9" stroke-width="1.8"/>
+    <text x="905" y="759" font-size="11.5" font-weight="bold" text-anchor="middle">CU-09 Autenticar administrador (JWT HS256)</text>
+  </g>
+
+  <!-- Asociaciones Actores -> Casos de uso -->
+  <line x1="135" y1="190" x2="285" y2="115" stroke="#333" stroke-width="1.5"/>
+  <line x1="135" y1="195" x2="275" y2="180" stroke="#333" stroke-width="1.5"/>
+  <line x1="135" y1="205" x2="285" y2="245" stroke="#333" stroke-width="1.5"/>
+  <line x1="135" y1="215" x2="275" y2="310" stroke="#333" stroke-width="1.5"/>
+
+  <line x1="135" y1="505" x2="275" y2="395" stroke="#333" stroke-width="1.5"/>
+  <line x1="135" y1="515" x2="275" y2="475" stroke="#333" stroke-width="1.5"/>
+  <line x1="135" y1="525" x2="275" y2="555" stroke="#333" stroke-width="1.5"/>
+  <line x1="135" y1="535" x2="268" y2="635" stroke="#333" stroke-width="1.5"/>
+
+  <line x1="135" y1="775" x2="268" y2="715" stroke="#333" stroke-width="1.5"/>
+  <line x1="135" y1="785" x2="268" y2="780" stroke="#333" stroke-width="1.5"/>
+  <line x1="135" y1="795" x2="268" y2="845" stroke="#333" stroke-width="1.5"/>
+
+  <!-- Asociación CU-01 -> Firebase Auth -->
+  <line x1="575" y1="115" x2="1150" y2="115" stroke="#2b579a" stroke-width="1.6"/>
+
+  <!-- Relaciones <<include>> (flecha del caso base al caso incluido) -->
+  <line x1="585" y1="382" x2="740" y2="352" stroke="#6d28d9" stroke-width="1.7" stroke-dasharray="6,4" marker-end="url(#arrowOpen)"/>
+  <text x="662" y="355" font-size="11" font-weight="bold" fill="#6d28d9" text-anchor="middle">&lt;&lt;include&gt;&gt;</text>
+
+  <line x1="592" y1="718" x2="745" y2="745" stroke="#6d28d9" stroke-width="1.7" stroke-dasharray="6,4" marker-end="url(#arrowOpen)"/>
+  <text x="670" y="725" font-size="11" font-weight="bold" fill="#6d28d9" text-anchor="middle">&lt;&lt;include&gt;&gt;</text>
+
+  <line x1="592" y1="778" x2="745" y2="762" stroke="#6d28d9" stroke-width="1.7" stroke-dasharray="6,4" marker-end="url(#arrowOpen)"/>
+  <text x="670" y="786" font-size="11" font-weight="bold" fill="#6d28d9" text-anchor="middle">&lt;&lt;include&gt;&gt;</text>
+
+  <!-- Relaciones <<extend>> (flecha del caso extensor hacia el caso base) -->
+  <line x1="740" y1="432" x2="585" y2="405" stroke="#15803d" stroke-width="1.7" stroke-dasharray="6,4" marker-end="url(#arrowOpen)"/>
+  <text x="665" y="438" font-size="11" font-weight="bold" fill="#15803d" text-anchor="middle">&lt;&lt;extend&gt;&gt; [cupón válido]</text>
+
+  <line x1="740" y1="555" x2="585" y2="555" stroke="#15803d" stroke-width="1.7" stroke-dasharray="6,4" marker-end="url(#arrowOpen)"/>
+  <text x="662" y="546" font-size="11" font-weight="bold" fill="#15803d" text-anchor="middle">&lt;&lt;extend&gt;&gt; [cumpleaños activo]</text>
+</svg>

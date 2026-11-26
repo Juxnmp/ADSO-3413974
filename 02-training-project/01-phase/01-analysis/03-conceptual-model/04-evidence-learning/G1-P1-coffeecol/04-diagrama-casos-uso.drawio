@@ -1,0 +1,92 @@
+<mxfile host="app.diagrams.net" modified="2026-11-26T18:00:00.000Z" agent="5.0" version="24.0.0" type="device">
+  <diagram id="coffeecol-uc" name="Casos de Uso CoffeeCol">
+    <mxGraphModel dx="1422" dy="900" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1400" pageHeight="980" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <!-- Frontera del sistema -->
+        <mxCell id="sys" value="Sistema Web CoffeeCol / Tantico Café (E-Commerce &amp; Fidelización)" style="swimlane;whiteSpace=wrap;html=1;startSize=35;fillColor=#fdfaf6;strokeColor=#5c3317;fontStyle=1;fontSize=14;" vertex="1" parent="1">
+          <mxGeometry x="250" y="40" width="900" height="880" as="geometry" />
+        </mxCell>
+        <!-- Casos de uso dentro de la frontera -->
+        <mxCell id="cu01" value="CU-01 Autenticar usuario cliente" style="ellipse;whiteSpace=wrap;html=1;fillColor=#fff2cc;strokeColor=#d6b656;fontStyle=1;" vertex="1" parent="sys">
+          <mxGeometry x="80" y="55" width="240" height="55" as="geometry" />
+        </mxCell>
+        <mxCell id="cu02" value="CU-02 Explorar y filtrar catálogo de productos" style="ellipse;whiteSpace=wrap;html=1;fillColor=#fff2cc;strokeColor=#d6b656;fontStyle=1;" vertex="1" parent="sys">
+          <mxGeometry x="80" y="130" width="260" height="55" as="geometry" />
+        </mxCell>
+        <mxCell id="cu04" value="CU-04 Gestionar carrito de compras" style="ellipse;whiteSpace=wrap;html=1;fillColor=#fff2cc;strokeColor=#d6b656;fontStyle=1;" vertex="1" parent="sys">
+          <mxGeometry x="80" y="205" width="240" height="55" as="geometry" />
+        </mxCell>
+        <mxCell id="cu08" value="CU-08 Enviar solicitud de contacto comercial" style="ellipse;whiteSpace=wrap;html=1;fillColor=#fff2cc;strokeColor=#d6b656;fontStyle=1;" vertex="1" parent="sys">
+          <mxGeometry x="80" y="280" width="260" height="55" as="geometry" />
+        </mxCell>
+        <mxCell id="cu03" value="CU-03 Realizar checkout de pedido&#xa;---&#xa;PE-02: Ingreso de cupón Tantico" style="ellipse;whiteSpace=wrap;html=1;fillColor=#dae8fc;strokeColor=#6c8ebf;fontStyle=1;" vertex="1" parent="sys">
+          <mxGeometry x="80" y="365" width="260" height="70" as="geometry" />
+        </mxCell>
+        <mxCell id="cu13" value="CU-13 Verificar sesión y recalcular total de orden" style="ellipse;whiteSpace=wrap;html=1;fillColor=#e1d5e7;strokeColor=#9673a6;" vertex="1" parent="sys">
+          <mxGeometry x="540" y="315" width="280" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="cu15" value="CU-15 Aplicar cupón de recompensa en pedido" style="ellipse;whiteSpace=wrap;html=1;fillColor=#d5e8d4;strokeColor=#82b366;" vertex="1" parent="sys">
+          <mxGeometry x="540" y="400" width="280" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="cu05" value="CU-05 Canjear recompensa de fidelización" style="ellipse;whiteSpace=wrap;html=1;fillColor=#dae8fc;strokeColor=#6c8ebf;fontStyle=1;" vertex="1" parent="sys">
+          <mxGeometry x="80" y="460" width="260" height="55" as="geometry" />
+        </mxCell>
+        <mxCell id="cu06" value="CU-06 Consultar perfil, historial y puntos&#xa;---&#xa;PE-01: Mes de cumpleaños activo" style="ellipse;whiteSpace=wrap;html=1;fillColor=#dae8fc;strokeColor=#6c8ebf;fontStyle=1;" vertex="1" parent="sys">
+          <mxGeometry x="80" y="535" width="260" height="70" as="geometry" />
+        </mxCell>
+        <mxCell id="cu14" value="CU-14 Reclamar bono anual de cumpleaños" style="ellipse;whiteSpace=wrap;html=1;fillColor=#d5e8d4;strokeColor=#82b366;" vertex="1" parent="sys">
+          <mxGeometry x="540" y="540" width="280" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="cu07" value="CU-07 Gestionar direcciones y productos favoritos" style="ellipse;whiteSpace=wrap;html=1;fillColor=#dae8fc;strokeColor=#6c8ebf;fontStyle=1;" vertex="1" parent="sys">
+          <mxGeometry x="80" y="625" width="275" height="55" as="geometry" />
+        </mxCell>
+        <mxCell id="cu09" value="CU-09 Autenticar administrador del sistema (JWT)" style="ellipse;whiteSpace=wrap;html=1;fillColor=#f8cecc;strokeColor=#b85450;fontStyle=1;" vertex="1" parent="sys">
+          <mxGeometry x="540" y="710" width="290" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="cu10" value="CU-10 Gestionar catálogo de productos y anuncios" style="ellipse;whiteSpace=wrap;html=1;fillColor=#f8cecc;strokeColor=#b85450;fontStyle=1;" vertex="1" parent="sys">
+          <mxGeometry x="80" y="700" width="280" height="55" as="geometry" />
+        </mxCell>
+        <mxCell id="cu11" value="CU-11 Gestionar estado de pedidos y clientes" style="ellipse;whiteSpace=wrap;html=1;fillColor=#f8cecc;strokeColor=#b85450;fontStyle=1;" vertex="1" parent="sys">
+          <mxGeometry x="80" y="770" width="280" height="55" as="geometry" />
+        </mxCell>
+        <mxCell id="cu12" value="CU-12 Consultar y exportar reportes analíticos" style="ellipse;whiteSpace=wrap;html=1;fillColor=#f8cecc;strokeColor=#b85450;fontStyle=1;" vertex="1" parent="sys">
+          <mxGeometry x="380" y="810" width="280" height="55" as="geometry" />
+        </mxCell>
+        <!-- Actores fuera de la frontera -->
+        <mxCell id="act_vis" value="Visitante" style="shape=umlActor;verticalLabelPosition=bottom;verticalAlign=top;html=1;outlineConnect=0;fontStyle=1;" vertex="1" parent="1">
+          <mxGeometry x="90" y="180" width="40" height="80" as="geometry" />
+        </mxCell>
+        <mxCell id="act_cli" value="Cliente Registrado" style="shape=umlActor;verticalLabelPosition=bottom;verticalAlign=top;html=1;outlineConnect=0;fontStyle=1;" vertex="1" parent="1">
+          <mxGeometry x="90" y="510" width="40" height="80" as="geometry" />
+        </mxCell>
+        <mxCell id="act_adm" value="Administrador" style="shape=umlActor;verticalLabelPosition=bottom;verticalAlign=top;html=1;outlineConnect=0;fontStyle=1;" vertex="1" parent="1">
+          <mxGeometry x="90" y="780" width="40" height="80" as="geometry" />
+        </mxCell>
+        <mxCell id="act_fb" value="Servicio Google&#xa;Firebase Auth" style="shape=umlActor;verticalLabelPosition=bottom;verticalAlign=top;html=1;outlineConnect=0;fontStyle=1;" vertex="1" parent="1">
+          <mxGeometry x="1230" y="85" width="40" height="80" as="geometry" />
+        </mxCell>
+        <!-- Relaciones -->
+        <mxCell id="gen1" value="Generalización" style="endArrow=block;endSize=14;endFill=0;html=1;strokeWidth=2;" edge="1" parent="1" source="act_cli" target="act_vis">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="inc1" value="&lt;&lt;include&gt;&gt;" style="endArrow=open;endSize=12;dashed=1;html=1;strokeWidth=1.5;" edge="1" parent="sys" source="cu03" target="cu13">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="inc2" value="&lt;&lt;include&gt;&gt;" style="endArrow=open;endSize=12;dashed=1;html=1;strokeWidth=1.5;" edge="1" parent="sys" source="cu10" target="cu09">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="inc3" value="&lt;&lt;include&gt;&gt;" style="endArrow=open;endSize=12;dashed=1;html=1;strokeWidth=1.5;" edge="1" parent="sys" source="cu11" target="cu09">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="ext1" value="&lt;&lt;extend&gt;&gt;&#xa;[cumpleaños activo]" style="endArrow=open;endSize=12;dashed=1;html=1;strokeWidth=1.5;" edge="1" parent="sys" source="cu14" target="cu06">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="ext2" value="&lt;&lt;extend&gt;&gt;&#xa;[cupón válido]" style="endArrow=open;endSize=12;dashed=1;html=1;strokeWidth=1.5;" edge="1" parent="sys" source="cu15" target="cu03">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>
