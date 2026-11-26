@@ -1,0 +1,12 @@
+<mxfile host="app.diagrams.net" modified="2026-11-26T18:20:00.000Z" agent="5.0" version="24.0.0" type="device">
+  <diagram id="mer-coffeecol" name="MER CoffeeCol">
+    <mxGraphModel dx="1280" dy="820" grid="1" gridSize="10" page="1" pageWidth="1280" pageHeight="820">
+      <root>
+        <mxCell id="0"/><mxCell id="1" parent="0"/>
+        <mxCell id="e1" value="USUARIOS (PK id, UK firebase_uid, UK email)" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#dae8fc;strokeColor=#6c8ebf;" vertex="1" parent="1"><mxGeometry x="40" y="70" width="260" height="140" as="geometry"/></mxCell>
+        <mxCell id="e2" value="PEDIDOS (PK id, UK numero_pedido, FK usuario_id)" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#dae8fc;strokeColor=#6c8ebf;" vertex="1" parent="1"><mxGeometry x="430" y="275" width="260" height="150" as="geometry"/></mxCell>
+        <mxCell id="e3" value="PEDIDO_ITEMS (PK id, FK pedido_id, FK producto_id, cantidad, precio_unitario)" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#e1d5e7;strokeColor=#9673a6;" vertex="1" parent="1"><mxGeometry x="820" y="295" width="280" height="140" as="geometry"/></mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>
