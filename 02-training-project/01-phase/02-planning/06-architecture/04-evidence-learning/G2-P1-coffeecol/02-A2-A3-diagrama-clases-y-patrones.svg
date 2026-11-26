@@ -1,0 +1,222 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1360 920" width="100%" height="100%" font-family="Arial, sans-serif">
+  <defs>
+    <marker id="inh" markerWidth="12" markerHeight="12" refX="11" refY="6" orient="auto">
+      <polygon points="1,1 11,6 1,11" fill="#fff" stroke="#222" stroke-width="1.8"/>
+    </marker>
+    <marker id="comp" markerWidth="14" markerHeight="10" refX="1" refY="5" orient="auto">
+      <polygon points="1,5 7,1 13,5 7,9" fill="#111" stroke="#111" stroke-width="1.2"/>
+    </marker>
+    <marker id="aggr" markerWidth="14" markerHeight="10" refX="1" refY="5" orient="auto">
+      <polygon points="1,5 7,1 13,5 7,9" fill="#fff" stroke="#111" stroke-width="1.5"/>
+    </marker>
+    <marker id="openA" markerWidth="10" markerHeight="10" refX="9" refY="5" orient="auto">
+      <path d="M1,1 L9,5 L1,9" fill="none" stroke="#222" stroke-width="1.5"/>
+    </marker>
+  </defs>
+  <rect width="1360" height="920" fill="#fff"/>
+  <text x="680" y="26" font-size="15.5" font-weight="bold" fill="#2c1810" text-anchor="middle">A2 &amp; A3 · Diagrama de Clases de Diseño Orientado a Objetos y Patrones GoF (Strategy, Facade, Singleton) · CoffeeCol</text>
+
+  <!-- Usuario (abstract) -->
+  <g transform="translate(170,45)">
+    <rect width="270" height="120" rx="4" fill="#fff4e6" stroke="#b45309" stroke-width="2"/>
+    <line x1="0" y1="34" x2="270" y2="34" stroke="#b45309"/>
+    <line x1="0" y1="88" x2="270" y2="88" stroke="#b45309"/>
+    <text x="135" y="14" font-size="10" font-style="italic" text-anchor="middle">&lt;&lt;abstract&gt;&gt;</text>
+    <text x="135" y="28" font-size="12.5" font-weight="bold" font-style="italic" text-anchor="middle">Usuario</text>
+    <text x="10" y="50" font-size="10.5"># idUsuario: int</text>
+    <text x="10" y="65" font-size="10.5"># nombre: string | # email: string</text>
+    <text x="10" y="80" font-size="10.5"># fechaRegistro: DateTime</text>
+    <text x="10" y="106" font-size="10.5">+ validarCredencial(token: string): bool</text>
+  </g>
+
+  <!-- ClienteRegistrado -->
+  <g transform="translate(20,220)">
+    <rect width="285" height="150" rx="4" fill="#e8f4fd" stroke="#1d4ed8" stroke-width="2"/>
+    <line x1="0" y1="26" x2="285" y2="26" stroke="#1d4ed8"/>
+    <line x1="0" y1="88" x2="285" y2="88" stroke="#1d4ed8"/>
+    <text x="142" y="18" font-size="12.5" font-weight="bold" text-anchor="middle">ClienteRegistrado</text>
+    <text x="10" y="42" font-size="10.5">- firebaseUid: string</text>
+    <text x="10" y="57" font-size="10.5">- fechaNacimiento: Date</text>
+    <text x="10" y="72" font-size="10.5">- puntosAcumulados: int</text>
+    <text x="10" y="84" font-size="10.5">- anioBonoCumpleanos: int</text>
+    <text x="10" y="104" font-size="10.5">+ calcularNivelFidelizacion(): string</text>
+    <text x="10" y="120" font-size="10.5">+ acreditarPuntos(pts: int): void</text>
+    <text x="10" y="136" font-size="10.5">+ descontarPuntos(pts: int): bool</text>
+  </g>
+
+  <!-- Administrador -->
+  <g transform="translate(335,220)">
+    <rect width="265" height="135" rx="4" fill="#fee2e2" stroke="#b91c1c" stroke-width="2"/>
+    <line x1="0" y1="26" x2="265" y2="26" stroke="#b91c1c"/>
+    <line x1="0" y1="78" x2="265" y2="78" stroke="#b91c1c"/>
+    <text x="132" y="18" font-size="12.5" font-weight="bold" text-anchor="middle">Administrador</text>
+    <text x="10" y="42" font-size="10.5">- usuarioLogin: string</text>
+    <text x="10" y="57" font-size="10.5">- passwordHash: string</text>
+    <text x="10" y="72" font-size="10.5">- intentosFallidos: int</text>
+    <text x="10" y="96" font-size="10.5">+ verificarPasswordBcrypt(c: string): bool</text>
+    <text x="10" y="112" font-size="10.5">+ estaBloqueadoPorIntentos(): bool</text>
+    <text x="10" y="128" font-size="10.5">+ emitirTokenJwt(sec: string): string</text>
+  </g>
+
+  <line x1="162" y1="220" x2="265" y2="165" stroke="#222" stroke-width="1.8" marker-end="url(#inh)"/>
+  <line x1="467" y1="220" x2="355" y2="165" stroke="#222" stroke-width="1.8" marker-end="url(#inh)"/>
+
+  <!-- CheckoutFacade (Patron Facade) -->
+  <g transform="translate(650,45)">
+    <rect width="335" height="125" rx="4" fill="#dcfce7" stroke="#15803d" stroke-width="2.2"/>
+    <line x1="0" y1="34" x2="335" y2="34" stroke="#15803d"/>
+    <line x1="0" y1="80" x2="335" y2="80" stroke="#15803d"/>
+    <text x="167" y="14" font-size="10" font-weight="bold" fill="#15803d" text-anchor="middle">&lt;&lt;Patrón GoF: Facade&gt;&gt;</text>
+    <text x="167" y="28" font-size="12.5" font-weight="bold" text-anchor="middle">CheckoutFacade</text>
+    <text x="10" y="52" font-size="10.5">- estrategiaEnvio: IEstrategiaEnvio</text>
+    <text x="10" y="68" font-size="10.5">- servicioFidelizacion: ServicioFidelizacion</text>
+    <text x="10" y="98" font-size="10.5">+ confirmarPedidoAtomico(cli: ClienteRegistrado,</text>
+    <text x="18" y="114" font-size="10.5">items: array, dir: string): Pedido</text>
+  </g>
+
+  <!-- ConexionPdo (Patron Singleton) -->
+  <g transform="translate(1045,45)">
+    <rect width="285" height="135" rx="4" fill="#f3e8ff" stroke="#6d28d9" stroke-width="2.2"/>
+    <line x1="0" y1="34" x2="285" y2="34" stroke="#6d28d9"/>
+    <line x1="0" y1="74" x2="285" y2="74" stroke="#6d28d9"/>
+    <text x="142" y="14" font-size="10" font-weight="bold" fill="#6d28d9" text-anchor="middle">&lt;&lt;Patrón GoF: Singleton&gt;&gt;</text>
+    <text x="142" y="28" font-size="12.5" font-weight="bold" text-anchor="middle">ConexionPdo</text>
+    <text x="10" y="50" font-size="10.5" text-decoration="underline">- instancia: ConexionPdo</text>
+    <text x="10" y="66" font-size="10.5">- pdo: PDO</text>
+    <text x="10" y="90" font-size="10.5">- ConexionPdo()</text>
+    <text x="10" y="106" font-size="10.5" text-decoration="underline">+ obtenerInstancia(): ConexionPdo</text>
+    <text x="10" y="122" font-size="10.5">+ iniciarTransaccion() / confirmarTransaccion()</text>
+  </g>
+
+  <!-- Pedido -->
+  <g transform="translate(350,420)">
+    <rect width="295" height="165" rx="4" fill="#e8f4fd" stroke="#1d4ed8" stroke-width="2"/>
+    <line x1="0" y1="26" x2="295" y2="26" stroke="#1d4ed8"/>
+    <line x1="0" y1="106" x2="295" y2="106" stroke="#1d4ed8"/>
+    <text x="147" y="18" font-size="12.5" font-weight="bold" text-anchor="middle">Pedido</text>
+    <text x="10" y="42" font-size="10.5">- idPedido: int | - numeroPedido: string</text>
+    <text x="10" y="57" font-size="10.5">- idUsuario: int | - fechaCreacion: DateTime</text>
+    <text x="10" y="72" font-size="10.5">- subtotal: float | - costoEnvio: float</text>
+    <text x="10" y="87" font-size="10.5">- total: float | - estado: string</text>
+    <text x="10" y="100" font-size="10.5">- direccionEntrega: string</text>
+    <text x="10" y="122" font-size="10.5">+ agregarDetalle(p: Producto, c: int): void</text>
+    <text x="10" y="138" font-size="10.5">+ recalcularTotales(e: IEstrategiaEnvio): float</text>
+    <text x="10" y="154" font-size="10.5">+ cambiarEstado(nuevoEstado: string): bool</text>
+  </g>
+
+  <!-- DetallePedido (Composicion con Pedido) -->
+  <g transform="translate(360,660)">
+    <rect width="275" height="115" rx="4" fill="#e8f4fd" stroke="#1d4ed8" stroke-width="2"/>
+    <line x1="0" y1="26" x2="275" y2="26" stroke="#1d4ed8"/>
+    <line x1="0" y1="84" x2="275" y2="84" stroke="#1d4ed8"/>
+    <text x="137" y="18" font-size="12.5" font-weight="bold" text-anchor="middle">DetallePedido</text>
+    <text x="10" y="42" font-size="10.5">- idDetalle: int | - idPedido: int</text>
+    <text x="10" y="58" font-size="10.5">- idProducto: int | - cantidad: int</text>
+    <text x="10" y="74" font-size="10.5">- precioUnitario: float</text>
+    <text x="10" y="102" font-size="10.5">+ calcularSubtotalLinea(): float</text>
+  </g>
+  <line x1="497" y1="585" x2="497" y2="660" stroke="#111" stroke-width="2" marker-start="url(#comp)"/>
+  <text x="506" y="605" font-size="11" font-weight="bold">1</text>
+  <text x="506" y="652" font-size="11" font-weight="bold">1..* (Composición)</text>
+
+  <!-- IEstrategiaEnvio (Patron Strategy) -->
+  <g transform="translate(720,415)">
+    <rect width="285" height="85" rx="4" fill="#fef9c3" stroke="#a16207" stroke-width="2.2"/>
+    <line x1="0" y1="34" x2="285" y2="34" stroke="#a16207"/>
+    <text x="142" y="14" font-size="10" font-weight="bold" fill="#a16207" text-anchor="middle">&lt;&lt;interface · Patrón GoF: Strategy&gt;&gt;</text>
+    <text x="142" y="28" font-size="12.5" font-weight="bold" text-anchor="middle">IEstrategiaEnvio</text>
+    <text x="12" y="62" font-size="10.5">+ calcularCostoEnvio(subtotalCOP: float): float</text>
+  </g>
+
+  <!-- EnvioEstandar -->
+  <g transform="translate(690,555)">
+    <rect width="235" height="90" rx="4" fill="#fef9c3" stroke="#a16207" stroke-width="1.8"/>
+    <line x1="0" y1="24" x2="235" y2="24" stroke="#a16207"/>
+    <line x1="0" y1="52" x2="235" y2="52" stroke="#a16207"/>
+    <text x="117" y="17" font-size="12" font-weight="bold" text-anchor="middle">EnvioEstandar</text>
+    <text x="10" y="42" font-size="10.5">- tarifaBaseCOP: float = 12000</text>
+    <text x="10" y="74" font-size="10">+ calcularCostoEnvio(sub: float): float</text>
+  </g>
+
+  <!-- EnvioGratuitoMayor150k -->
+  <g transform="translate(945,555)">
+    <rect width="250" height="90" rx="4" fill="#fef9c3" stroke="#a16207" stroke-width="1.8"/>
+    <line x1="0" y1="24" x2="250" y2="24" stroke="#a16207"/>
+    <line x1="0" y1="52" x2="250" y2="52" stroke="#a16207"/>
+    <text x="125" y="17" font-size="12" font-weight="bold" text-anchor="middle">EnvioGratuitoMayor150k</text>
+    <text x="10" y="42" font-size="10.5">- umbralGratisCOP: float = 150000</text>
+    <text x="10" y="74" font-size="10">+ calcularCostoEnvio(sub: float): float</text>
+  </g>
+  <line x1="805" y1="555" x2="840" y2="500" stroke="#222" stroke-width="1.6" stroke-dasharray="5,4" marker-end="url(#inh)"/>
+  <line x1="1060" y1="555" x2="900" y2="500" stroke="#222" stroke-width="1.6" stroke-dasharray="5,4" marker-end="url(#inh)"/>
+
+  <!-- Producto y CategoriaProducto (Agregacion) -->
+  <g transform="translate(715,695)">
+    <rect width="280" height="145" rx="4" fill="#fff4e6" stroke="#b45309" stroke-width="2"/>
+    <line x1="0" y1="26" x2="280" y2="26" stroke="#b45309"/>
+    <line x1="0" y1="96" x2="280" y2="96" stroke="#b45309"/>
+    <text x="140" y="18" font-size="12.5" font-weight="bold" text-anchor="middle">Producto</text>
+    <text x="10" y="42" font-size="10.5">- idProducto: int | - idCategoria: int</text>
+    <text x="10" y="58" font-size="10.5">- nombre: string | - precio: float</text>
+    <text x="10" y="74" font-size="10.5">- precioAntes: float | - ratingValor: float</text>
+    <text x="10" y="88" font-size="10.5">- unidad: string | - imagenUrl: string</text>
+    <text x="10" y="114" font-size="10.5">+ obtenerPrecioVigente(): float</text>
+    <text x="10" y="130" font-size="10.5">+ tieneDescuentoActivo(): bool</text>
+  </g>
+
+  <g transform="translate(1070,710)">
+    <rect width="260" height="115" rx="4" fill="#fff4e6" stroke="#b45309" stroke-width="2"/>
+    <line x1="0" y1="26" x2="260" y2="26" stroke="#b45309"/>
+    <line x1="0" y1="80" x2="260" y2="80" stroke="#b45309"/>
+    <text x="130" y="18" font-size="12.5" font-weight="bold" text-anchor="middle">CategoriaProducto</text>
+    <text x="10" y="42" font-size="10.5">- idCategoria: int | - slug: string</text>
+    <text x="10" y="58" font-size="10.5">- nombre: string</text>
+    <text x="10" y="72" font-size="10.5">- descripcion: string</text>
+    <text x="10" y="100" font-size="10.5">+ listarProductosActivos(): Producto[]</text>
+  </g>
+  <line x1="1070" y1="765" x2="995" y2="765" stroke="#111" stroke-width="1.8" marker-start="url(#aggr)"/>
+  <text x="1052" y="756" font-size="11" font-weight="bold">1</text>
+  <text x="1002" y="756" font-size="11" font-weight="bold">0..* (Agregación)</text>
+
+  <!-- ServicioFidelizacion y Recompensa -->
+  <g transform="translate(20,450)">
+    <rect width="290" height="125" rx="4" fill="#dcfce7" stroke="#15803d" stroke-width="2"/>
+    <line x1="0" y1="26" x2="290" y2="26" stroke="#15803d"/>
+    <line x1="0" y1="54" x2="290" y2="54" stroke="#15803d"/>
+    <text x="145" y="18" font-size="12.5" font-weight="bold" text-anchor="middle">ServicioFidelizacion</text>
+    <text x="10" y="44" font-size="10.5">- factorConversionCOP: int = 1000</text>
+    <text x="10" y="74" font-size="10">+ calcularPuntosPorCompra(tot: float): int</text>
+    <text x="10" y="92" font-size="10">+ procesarCanjeRecompensa(c, r): string</text>
+    <text x="10" y="110" font-size="10">+ aplicarBonoCumpleanos(c): int</text>
+  </g>
+
+  <g transform="translate(20,645)">
+    <rect width="290" height="125" rx="4" fill="#dcfce7" stroke="#15803d" stroke-width="2"/>
+    <line x1="0" y1="26" x2="290" y2="26" stroke="#15803d"/>
+    <line x1="0" y1="82" x2="290" y2="82" stroke="#15803d"/>
+    <text x="145" y="18" font-size="12.5" font-weight="bold" text-anchor="middle">Recompensa</text>
+    <text x="10" y="42" font-size="10.5">- idRecompensa: int | - codigo: string</text>
+    <text x="10" y="58" font-size="10.5">- nombre: string | - puntosRequeridos: int</text>
+    <text x="10" y="74" font-size="10.5">- prefijoCupon: string</text>
+    <text x="10" y="100" font-size="10.5">+ esDesbloqueablePor(pts: int): bool</text>
+    <text x="10" y="116" font-size="10.5">+ generarCodigoCupon(): string</text>
+  </g>
+
+  <!-- Asociaciones con multiplicidades -->
+  <line x1="250" y1="370" x2="380" y2="420" stroke="#222" stroke-width="1.6" marker-end="url(#openA)"/>
+  <text x="255" y="388" font-size="11" font-weight="bold">1</text>
+  <text x="348" y="414" font-size="11" font-weight="bold">0..*</text>
+
+  <line x1="635" y1="715" x2="715" y2="745" stroke="#222" stroke-width="1.6" marker-end="url(#openA)"/>
+  <text x="642" y="712" font-size="11" font-weight="bold">0..*</text>
+  <text x="696" y="740" font-size="11" font-weight="bold">1</text>
+
+  <line x1="645" y1="458" x2="720" y2="458" stroke="#222" stroke-width="1.6" stroke-dasharray="5,4" marker-end="url(#openA)"/>
+  <line x1="165" y1="575" x2="165" y2="645" stroke="#222" stroke-width="1.6" marker-end="url(#openA)"/>
+  <text x="172" y="592" font-size="11" font-weight="bold">1</text>
+  <text x="172" y="638" font-size="11" font-weight="bold">0..*</text>
+
+  <line x1="815" y1="170" x2="850" y2="415" stroke="#15803d" stroke-width="1.6" marker-end="url(#openA)"/>
+  <line x1="720" y1="170" x2="550" y2="420" stroke="#15803d" stroke-width="1.6" marker-end="url(#openA)"/>
+  <line x1="985" y1="110" x2="1045" y2="110" stroke="#6d28d9" stroke-width="1.6" stroke-dasharray="5,4" marker-end="url(#openA)"/>
+</svg>

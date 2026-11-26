@@ -1,0 +1,12 @@
+<mxfile host="app.diagrams.net" modified="2026-11-26T18:40:00.000Z" agent="5.0" version="24.0.0" type="device">
+  <diagram id="comp-coffeecol" name="Componentes CoffeeCol">
+    <mxGraphModel dx="1240" dy="660" grid="1" gridSize="10" page="1" pageWidth="1240" pageHeight="660">
+      <root>
+        <mxCell id="0"/><mxCell id="1" parent="0"/>
+        <mxCell id="k1" value="&lt;&lt;component&gt;&gt;&#xa;C1: UI Tienda &amp; Admin SPA" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#fff2cc;strokeColor=#d6b656;" vertex="1" parent="1"><mxGeometry x="30" y="225" width="220" height="140" as="geometry"/></mxCell>
+        <mxCell id="k4" value="&lt;&lt;component&gt;&gt;&#xa;C4: Servicio Pedidos (Provee IPedidos)" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#d5e8d4;strokeColor=#82b366;" vertex="1" parent="1"><mxGeometry x="410" y="315" width="280" height="100" as="geometry"/></mxCell>
+        <mxCell id="k7" value="&lt;&lt;component&gt;&gt;&#xa;C7: Gestor Persistencia PDO (Provee IDatosPDO)" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#e1d5e7;strokeColor=#9673a6;" vertex="1" parent="1"><mxGeometry x="880" y="235" width="280" height="140" as="geometry"/></mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>

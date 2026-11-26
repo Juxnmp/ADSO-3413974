@@ -1,0 +1,12 @@
+<mxfile host="app.diagrams.net" modified="2026-11-26T18:45:00.000Z" agent="5.0" version="24.0.0" type="device">
+  <diagram id="dep-coffeecol" name="Despliegue CoffeeCol">
+    <mxGraphModel dx="1220" dy="560" grid="1" gridSize="10" page="1" pageWidth="1220" pageHeight="560">
+      <root>
+        <mxCell id="0"/><mxCell id="1" parent="0"/>
+        <mxCell id="n1" value="&lt;&lt;device&gt;&gt;&#xa;Nodo 1: Cliente Navegador Web" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#fff2cc;strokeColor=#d6b656;" vertex="1" parent="1"><mxGeometry x="30" y="90" width="260" height="200" as="geometry"/></mxCell>
+        <mxCell id="n2" value="&lt;&lt;executionEnvironment&gt;&gt;&#xa;Nodo 2: Servidor Apache 2.4 + PHP 8.5 (HTTPS 443)" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#dae8fc;strokeColor=#6c8ebf;" vertex="1" parent="1"><mxGeometry x="455" y="70" width="300" height="220" as="geometry"/></mxCell>
+        <mxCell id="n3" value="&lt;&lt;databaseServer&gt;&gt;&#xa;Nodo 3: MariaDB 10.4 InnoDB (TCP 3306 Privado)" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#d5e8d4;strokeColor=#82b366;" vertex="1" parent="1"><mxGeometry x="915" y="85" width="260" height="200" as="geometry"/></mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>
