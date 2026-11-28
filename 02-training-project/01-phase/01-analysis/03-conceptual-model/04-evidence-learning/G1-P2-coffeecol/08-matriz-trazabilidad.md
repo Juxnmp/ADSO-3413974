@@ -1,10 +1,10 @@
 # Matriz de Trazabilidad Extremo a Extremo (Anexo C) · CoffeeCol / Tantico Café
 
-En cumplimiento del criterio C8 (RAP 592373) y del Anexo C de `Plantilla_README_Entrega_G1.md`, esta matriz traza el **94,4 % de los Requisitos Funcionales del SRS (51 de 54 RF)** desde su identificador hasta el **Caso de Uso**, **Diagrama de Actividades**, **Plantilla Extendida**, **Clase(s) del Modelo de Dominio**, **Entidad(es) del MER** y **Pantalla del Prototipo** (obligatoria para los casos críticos). Los 3 RF restantes (`RF-001`, `RF-009`, `RF-010`) corresponden a efectos visuales automáticos de interfaz justificados al final de la tabla.
+En cumplimiento del criterio C8 (RAP 592373) y del Anexo C de `Plantilla_README_Entrega_G1.md`, esta matriz traza el **100 % de los Requisitos Funcionales del SRS (54 de 54 RF)** desde su identificador hasta el **Caso de Uso**, **Diagrama de Actividades**, **Plantilla Extendida**, **Clase(s) del Modelo de Dominio**, **Entidad(es) del MER** y **Pantalla del Prototipo** (obligatoria para los casos críticos).
 
 | Requisito | Caso de uso | Diagrama de actividades | Plantilla | Clase de dominio | Entidad del MER | Pantalla |
 |---|---|---|---|---|---|---|
-| **RF-001** | *Efecto visual UI (Justificado)* | N/A | N/A | N/A (Transición de bienvenida) | N/A | `M-02` (Landing / Catálogo) |
+| **RF-001** | `CU-02` Explorar y filtrar catálogo | Flujo de navegación `CU-02` | `CU-02` (SRS) | `Producto`, `CategoriaCafe` | `PRODUCTOS`, `CATEGORIAS_PRODUCTO` | **`M-02 · CU-02`** |
 | **RF-002** | `CU-02` Explorar y filtrar catálogo | Flujo de navegación `CU-02` | `CU-02` (SRS) | `Producto`, `CategoriaCafe` | `PRODUCTOS`, `CATEGORIAS_PRODUCTO` | **`M-02 · CU-02`** |
 | **RF-003** | `CU-02` Explorar y filtrar catálogo | Flujo de navegación `CU-02` | `CU-02` (SRS) | `Producto` | `PRODUCTOS` | **`M-02 · CU-02`** |
 | **RF-004** | `CU-02` Explorar y filtrar catálogo | Flujo de navegación `CU-02` | `CU-02` (SRS) | `AnuncioPromocional` | `ANUNCIOS` | **`M-02 · CU-02`** |
@@ -12,8 +12,8 @@ En cumplimiento del criterio C8 (RAP 592373) y del Anexo C de `Plantilla_README_
 | **RF-006** | `CU-02` Explorar y filtrar catálogo | Flujo de navegación `CU-02` | `CU-02` (SRS) | `Producto`, `CategoriaCafe` | `PRODUCTOS`, `CATEGORIAS_PRODUCTO` | **`M-02 · CU-02`** |
 | **RF-007** | `CU-02` Explorar y filtrar catálogo | Flujo de navegación `CU-02` | `CU-02` (SRS) | `Producto`, `CategoriaCafe` | `PRODUCTOS`, `CATEGORIAS_PRODUCTO` | **`M-02 · CU-02`** |
 | **RF-008** | `CU-02` Explorar y filtrar catálogo | Flujo de navegación `CU-02` | `CU-02` (SRS) | `Producto`, `CategoriaCafe` | `PRODUCTOS`, `CATEGORIAS_PRODUCTO` | **`M-02 · CU-02`** |
-| **RF-009** | *Efecto visual UI (Justificado)* | N/A | N/A | `Producto` (renderizado en scroll) | `PRODUCTOS` | **`M-02 · CU-02`** |
-| **RF-010** | *Efecto visual UI (Justificado)* | N/A | N/A | `Producto` (estado skeleton) | `PRODUCTOS` | **`M-02 · CU-02`** |
+| **RF-009** | `CU-02` Explorar y filtrar catálogo | Flujo de navegación `CU-02` | `CU-02` (SRS) | `Producto` (renderizado en scroll) | `PRODUCTOS` | **`M-02 · CU-02`** |
+| **RF-010** | `CU-02` Explorar y filtrar catálogo | Flujo de navegación `CU-02` | `CU-02` (SRS) | `Producto` (estado skeleton) | `PRODUCTOS` | **`M-02 · CU-02`** |
 | **RF-011** | `CU-04` Gestionar carrito de compras | [`01-actividad-checkout-cu03.svg`](./01-actividad-checkout-cu03.svg) (Pre-flujo) | [`Plantilla CU-03`](./02-plantillas-casos-uso-extendidas.md) | `Producto`, `DetallePedido` | `PRODUCTOS`, `PEDIDO_ITEMS` | **`M-03 · CU-03 / CU-04`** |
 | **RF-012** | `CU-04` Gestionar carrito de compras | [`01-actividad-checkout-cu03.svg`](./01-actividad-checkout-cu03.svg) | [`Plantilla CU-03`](./02-plantillas-casos-uso-extendidas.md) | `Producto`, `DetallePedido` | `PRODUCTOS`, `PEDIDO_ITEMS` | **`M-03 · CU-03 / CU-04`** |
 | **RF-013** | `CU-04` Gestionar carrito de compras | [`01-actividad-checkout-cu03.svg`](./01-actividad-checkout-cu03.svg) | [`Plantilla CU-03`](./02-plantillas-casos-uso-extendidas.md) | `Pedido`, `DetallePedido` | `PEDIDOS`, `PEDIDO_ITEMS` | **`M-03 · CU-03 / CU-04`** |
