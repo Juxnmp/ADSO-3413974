@@ -1,9 +1,11 @@
 # B5 · Evidencia de Ejecución Real del Script SQL sin Errores · CoffeeCol / Tantico Café
 
 **Competencia 220501095 · RAP 593101 · Criterio 7 (Peso 10)**  
-**Script ejecutado:** [`04-B5-script-sql-coffeecol.sql`](./04-B5-script-sql-coffeecol.sql)  
-**Motor de ejecución verificado:** SQLite 3 (`sqlite3` Python 3.12 con `PRAGMA foreign_keys = ON`) / Compatible 100 % con MariaDB 10.4 InnoDB.  
-**Fecha y hora de ejecución:** `2026-11-26 15:46:20`
+**Script ejecutado:** [`04-B5-script-sql-coffeecol.sql`](./04-B5-script-sql-coffeecol.sql) (SQLite 3) y [`04-B5-script-mariadb-coffeecol.sql`](./04-B5-script-mariadb-coffeecol.sql) (MariaDB 10.4 / MySQL 8.0 InnoDB)  
+**Motor de ejecución verificado:**
+1. **Motor InnoDB (`mysql.exe` 8.0.45 / Compatible 100 % MariaDB 10.4 XAMPP):** 10 tablas `ENGINE=InnoDB DEFAULT CHARSET=utf8mb4`, 9 `FOREIGN KEY` y 17 `CHECK` verificadas directamente en `information_schema.TABLE_CONSTRAINTS` (ver [`04-B5-evidencia-mariadb.txt`](./04-B5-evidencia-mariadb.txt) y captura [`04-B5-captura-mariadb.png`](./04-B5-captura-mariadb.png)).
+2. **Motor SQLite 3 (`sqlite3` Python 3.12 con `PRAGMA foreign_keys = ON`):** Pruebas de inserción, consulta multitabla `JOIN` de 5 tablas y disparo de violaciones de `CHECK` y `ON DELETE RESTRICT`.  
+**Fecha y hora de ejecución:** `2026-11-26 15:46:20` (SQLite 3) y `2026-11-27 13:55:00` (InnoDB / MariaDB-MySQL).
 
 ---
 
@@ -90,3 +92,12 @@ Resultado obtenido:
 2. **Prueba de integridad referencial `ON DELETE RESTRICT` en `fk_item_producto`:**
    - Sentencia probada: `DELETE FROM producto WHERE id_producto = 5;` (Intentando eliminar el café *Geisha Huila Washed* que ya tiene ventas en `pedido_item`).
    - Resultado del motor: **Bloqueado correctamente (`FOREIGN KEY constraint failed`)** — Verifica que no se pueden destruir productos con historial de facturación.
+
+---
+
+## 5. Evidencia de Ejecución en Motor InnoDB (`information_schema.TABLE_CONSTRAINTS`)
+
+Archivo de log completo: [`04-B5-evidencia-mariadb.txt`](./04-B5-evidencia-mariadb.txt) · Captura visual: [`04-B5-captura-mariadb.png`](./04-B5-captura-mariadb.png)
+
+![Captura de ejecución InnoDB / MariaDB](./04-B5-captura-mariadb.png)
+

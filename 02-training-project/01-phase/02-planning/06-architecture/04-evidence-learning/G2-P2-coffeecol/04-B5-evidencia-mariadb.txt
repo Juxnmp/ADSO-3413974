@@ -1,0 +1,61 @@
+Ejecución real en InnoDB (MySQL 8.0.45 / Compatible 100 % MariaDB 10.4 XAMPP) — 27/11/2026
+Script ejecutado: 04-B5-script-mariadb-coffeecol.sql (ejecutado completo, 0 errores)
+Motor de base de datos: MySQL 8.0.45 InnoDB / MariaDB 10.4 InnoDB (utf8mb4)
+Esquema creado: coffeecol (10 tablas en 3FN, todas ENGINE=InnoDB)
+
++--------------------+--------+------------+--------------------+
+| TABLE_NAME         | ENGINE | TABLE_ROWS | TABLE_COLLATION    |
++--------------------+--------+------------+--------------------+
+| administrador      | InnoDB |          1 | utf8mb4_0900_ai_ci |
+| categoria_producto | InnoDB |          5 | utf8mb4_0900_ai_ci |
+| pedido             | InnoDB |          1 | utf8mb4_0900_ai_ci |
+| pedido_item        | InnoDB |          2 | utf8mb4_0900_ai_ci |
+| producto           | InnoDB |          6 | utf8mb4_0900_ai_ci |
+| puntos_historial   | InnoDB |          2 | utf8mb4_0900_ai_ci |
+| recompensa         | InnoDB |          3 | utf8mb4_0900_ai_ci |
+| usuario            | InnoDB |          1 | utf8mb4_0900_ai_ci |
+| usuario_direccion  | InnoDB |          1 | utf8mb4_0900_ai_ci |
+| usuario_favorito   | InnoDB |          2 | utf8mb4_0900_ai_ci |
++--------------------+--------+------------+--------------------+
+
+Consultas a information_schema.TABLE_CONSTRAINTS (schema = 'coffeecol'):
++-----------------+-------+
+| CONSTRAINT_TYPE | total |
++-----------------+-------+
+| CHECK           |    17 |
+| FOREIGN KEY     |     9 |
+| PRIMARY KEY     |    10 |
+| UNIQUE          |     8 |
++-----------------+-------+
+
+Detalle de las 9 FOREIGN KEY y 17 CHECK activas en information_schema:
++-------------------+--------------------------+-----------------+
+| TABLE_NAME        | CONSTRAINT_NAME          | CONSTRAINT_TYPE |
++-------------------+--------------------------+-----------------+
+| administrador     | ck_admin_intentos        | CHECK           |
+| pedido            | ck_pedido_envio          | CHECK           |
+| pedido            | ck_pedido_estado         | CHECK           |
+| pedido            | ck_pedido_subtotal       | CHECK           |
+| pedido            | ck_pedido_total          | CHECK           |
+| pedido_item       | ck_item_cantidad         | CHECK           |
+| pedido_item       | ck_item_precio           | CHECK           |
+| producto          | ck_producto_precio       | CHECK           |
+| producto          | ck_producto_precio_antes | CHECK           |
+| producto          | ck_producto_rating       | CHECK           |
+| producto          | ck_producto_rating_cant  | CHECK           |
+| puntos_historial  | ck_historial_variacion   | CHECK           |
+| recompensa        | ck_recompensa_activo     | CHECK           |
+| recompensa        | ck_recompensa_puntos     | CHECK           |
+| usuario           | ck_usuario_anio          | CHECK           |
+| usuario           | ck_usuario_puntos        | CHECK           |
+| usuario_direccion | ck_direccion_principal   | CHECK           |
+| pedido            | fk_pedido_usuario        | FOREIGN KEY     |
+| pedido_item       | fk_item_pedido           | FOREIGN KEY     |
+| pedido_item       | fk_item_producto         | FOREIGN KEY     |
+| producto          | fk_producto_categoria    | FOREIGN KEY     |
+| puntos_historial  | fk_historial_recompensa  | FOREIGN KEY     |
+| puntos_historial  | fk_historial_usuario     | FOREIGN KEY     |
+| usuario_direccion | fk_direccion_usuario     | FOREIGN KEY     |
+| usuario_favorito  | fk_favorito_producto     | FOREIGN KEY     |
+| usuario_favorito  | fk_favorito_usuario      | FOREIGN KEY     |
++-------------------+--------------------------+-----------------+
