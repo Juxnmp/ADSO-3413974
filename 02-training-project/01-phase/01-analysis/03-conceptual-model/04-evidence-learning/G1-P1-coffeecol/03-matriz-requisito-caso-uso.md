@@ -3,8 +3,8 @@
 Este artefacto documenta la interpretación del informe de requisitos (SRS de **CoffeeCol / Tantico Café** elaborado bajo la norma IEEE 830-1998) para modelar las funciones del software (criterio C3 · RAP 592373).
 
 - **Total de Requisitos Funcionales (RF) en el SRS:** 54 (`RF-001` a `RF-054`).
-- **Requisitos Funcionales cubiertos por Casos de Uso:** **51 de 54 RF (94,4 % de cobertura**, superando el mínimo exigible del 90 %).
-- **Requisitos Funcionales de presentación pura justificados:** **3 de 54 RF (5,6 %)** (`RF-001`, `RF-009`, `RF-010`), justificados explícitamente en la sección 3 porque corresponden a comportamientos visuales automáticos de la interfaz (transición CSS/JS, *scroll* con `IntersectionObserver` y *skeleton loading*) y no a objetivos iniciados como caso de uso independiente.
+- **Requisitos Funcionales cubiertos por Casos de Uso:** **54 de 54 RF (100 % de cobertura**, superando el mínimo exigible del 90 % y sin ningún requisito huérfano).
+- **Integración de requisitos de interacción de vista (`RF-001`, `RF-009`, `RF-010`):** Integrados explícitamente como pasos del flujo de experiencia del visitante dentro de **`CU-02 (Explorar y filtrar catálogo de productos)`** y documentados en la sección 3 por qué no se fragmentan en casos de uso atómicos separados.
 - **Total de Requisitos No Funcionales (RNF) diferenciados:** 22 (`RNF-001` a `RNF-022`), clasificados en la sección 4 para demostrar la distinción estricta entre funciones del negocio (RF) y atributos de calidad o restricciones técnicas (RNF).
 
 ---
@@ -37,7 +37,7 @@ Siguiendo la regla de arbitraje 1 de `Rubricas_G1.md` (los CRUD se agrupan en un
 
 | ID RF | Módulo SRS | Descripción del Requisito Funcional (SRS CoffeeCol) | Prioridad | Caso(s) de Uso que lo atienden | Estado de cobertura |
 |---|---|---|---|---|---|
-| **RF-001** | Presentación | Mostrar pantalla de bienvenida animada (`intro.php`) con transición automática a los 3 s. | Baja | *Comportamiento visual de UI (ver sección 3)* | Justificado (UI) |
+| **RF-001** | Presentación | Mostrar pantalla de bienvenida animada (`intro.php`) con transición automática a los 3 s. | Baja | **CU-02** Explorar y filtrar catálogo de productos *(paso inicial de entrada a la vitrina; ver sección 3)* | Cubierto (100 %) |
 | **RF-002** | Presentación | Presentar mapa interactivo SVG del Huila con los 37 municipios y datos cafeteros. | Media | **CU-02** Explorar y filtrar catálogo de productos | Cubierto |
 | **RF-003** | Presentación | Mostrar secciones informativas sobre beneficios del café y propósito de la marca. | Baja | **CU-02** Explorar y filtrar catálogo de productos | Cubierto |
 | **RF-004** | Presentación | Presentar carrusel de alianzas o *partners* de la marca. | Baja | **CU-02** Explorar y filtrar catálogo de productos | Cubierto |
@@ -45,8 +45,8 @@ Siguiendo la regla de arbitraje 1 de `Rubricas_G1.md` (los CRUD se agrupan en un
 | **RF-006** | Catálogo | Listar los productos disponibles organizados en 5 categorías (tueste claro, medio, oscuro, cápsulas y origen especial). | Alta | **CU-02** Explorar y filtrar catálogo de productos | Cubierto |
 | **RF-007** | Catálogo | Permitir filtrar el catálogo por categoría de producto. | Alta | **CU-02** Explorar y filtrar catálogo de productos | Cubierto |
 | **RF-008** | Catálogo | Mostrar en cada tarjeta de producto: imagen, nombre, categoría, calificación, precio actual y precio anterior con descuento. | Alta | **CU-02** Explorar y filtrar catálogo de productos | Cubierto |
-| **RF-009** | Catálogo | Aplicar animaciones de aparición progresiva (*scroll*) mediante `IntersectionObserver`. | Baja | *Comportamiento visual de UI (ver sección 3)* | Justificado (UI) |
-| **RF-010** | Catálogo | Mostrar estado de carga tipo *skeleton* mientras se obtienen productos desde la API. | Baja | *Comportamiento visual de UI / RNF-012 (ver sección 3)* | Justificado (UI) |
+| **RF-009** | Catálogo | Aplicar animaciones de aparición progresiva (*scroll*) mediante `IntersectionObserver`. | Baja | **CU-02** Explorar y filtrar catálogo de productos *(comportamiento durante la exploración; ver sección 3)* | Cubierto (100 %) |
+| **RF-010** | Catálogo | Mostrar estado de carga tipo *skeleton* mientras se obtienen productos desde la API. | Baja | **CU-02** Explorar y filtrar catálogo de productos *(retroalimentación de consulta al catálogo; ver sección 3)* | Cubierto (100 %) |
 | **RF-011** | Carrito | Permitir agregar productos al carrito de compras desde el catálogo. | Alta | **CU-04** Gestionar carrito de compras | Cubierto |
 | **RF-012** | Carrito | Permitir modificar la cantidad o eliminar productos del carrito. | Alta | **CU-04** Gestionar carrito de compras | Cubierto |
 | **RF-013** | Carrito | Persistir el contenido del carrito en `localStorage` entre sesiones de navegación. | Media | **CU-04** Gestionar carrito de compras | Cubierto |
