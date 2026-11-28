@@ -12,7 +12,7 @@ Esta matriz verifica la trazabilidad en **ambos sentidos** (como exige la secci�
 
 | ID Requisito (SRS) | Clase(s) del Diagrama A2 | Tabla(s) del Modelo Lógico B2 (3FN) | Componente(s) Vista A5 | Patrón GoF / Decisión de Diseño |
 |---|---|---|---|---|
-| **RF-001** a **RF-004** (Bienvenida, Mapa SVG Huila, Institucional) | `Producto`, `CategoriaProducto` | `producto`, `categoria_producto` | `C1: UI Tienda & Admin SPA`, `C3: Servicio Catálogo` | Renderizado vectorial SVG en cliente (`Nodo 1`) |
+| **RF-001**, **RF-002**, **RF-003**, **RF-004** (Bienvenida, Mapa SVG Huila, Institucional) | `Producto`, `CategoriaProducto` | `producto`, `categoria_producto` | `C1: UI Tienda & Admin SPA`, `C3: Servicio Catálogo` | Renderizado vectorial SVG en cliente (`Nodo 1`) |
 | **RF-005** (Modal promocional de anuncio activo) | `AnuncioPromocional`, `Administrador` | `anuncio`, `administrador` | `C1: UI Tienda`, `C3: Servicio Catálogo y Anuncios` | Exclusividad de 1 anuncio activo en BD |
 | **RF-006**, **RF-007**, **RF-008**, **RF-009**, **RF-010** (Catálogo en 5 categorías, filtro y tarjetas) | `CategoriaProducto`, `Producto`, `ConexionPdo` | `categoria_producto`, `producto` | `C1: UI Tienda`, `C3: Servicio Catálogo`, `C7: Gestor Persistencia PDO` | Agregación `CategoriaProducto o-- Producto`, índice B-Tree (`RNF-001`) |
 | **RF-011**, **RF-012**, **RF-013**, **RF-015**, **RF-016** (Gestión de carrito, persistencia y limpieza de huérfanos) | `Pedido`, `DetallePedido`, `Producto` | `producto`, `pedido`, `pedido_item` | `C1: UI Tienda`, `C3: Servicio Catálogo`, `C4: Servicio Pedidos` | Persistencia rápida en `localStorage` (`RNF-002`) + validación contra `ICatalogo` |

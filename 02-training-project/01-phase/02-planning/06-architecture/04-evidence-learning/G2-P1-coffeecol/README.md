@@ -8,17 +8,17 @@
 | Usuario de GitHub del autor | `@Juxnmp` |
 | Ficha | 3413974 |
 | Caso elegido (nombre del proyecto) | **CoffeeCol / Tantico Café** — Plataforma web de comercio electrónico y fidelización para café de especialidad del Huila (`https://github.com/estiben08/cafe`) |
-| Enlace al informe de análisis o SRS del caso (ruta en tu fork) | [`02-training-project/01-phase/01-analysis/03-conceptual-model/04-evidence-learning/G1-P2-coffeecol/07-informe-analisis.md`](../../../../01-analysis/03-conceptual-model/04-evidence-learning/G1-P2-coffeecol/07-informe-analisis.md) |
+| Enlace al informe de análisis o SRS del caso (ruta en tu fork) | [`02-training-project/01-phase/01-analysis/02-requirements/04-evidence-learning/SRS_CoffeeCol_IEEE830_SENA_ADSO.docx`](../../../../01-analysis/02-requirements/04-evidence-learning/SRS_CoffeeCol_IEEE830_SENA_ADSO.docx) e Informe de Análisis [`02-training-project/01-phase/01-analysis/03-conceptual-model/04-evidence-learning/G1-P2-coffeecol/07-informe-analisis.md`](../../../../01-analysis/03-conceptual-model/04-evidence-learning/G1-P2-coffeecol/07-informe-analisis.md) |
 | Cuenta de GitHub con la que haces los commits | `@Juxnmp` |
 
 ## 2. Origen del insumo y trabajo en equipo
 
 | Pregunta | Respuesta |
 |---|---|
-| ¿El SRS / informe de análisis lo elaboró un equipo? ¿Cuántas personas? | El código base (`estiben08/cafe`) y el SRS original (54 RF y 22 RNF) fueron elaborados por nuestro equipo de proyecto formativo de 3 integrantes (`@Juxnmp`, `@estiben08` y compañero de equipo); el informe de análisis verificado de la Guía 1 lo estructuré individualmente en `G1-P2-coffeecol`. |
+| ¿El SRS / informe de análisis lo elaboró un equipo? ¿Cuántas personas? | Sí, el SRS IEEE 830 (54 RF y 22 RNF) y el repositorio base (`estiben08/cafe`) fueron elaborados por nuestro equipo de proyecto formativo de 3 aprendices (`@Juxnmp`, `@estiben08` y `@joanvargas130204`); el informe de análisis verificado de la Guía 1 lo estructuré individualmente en `G1-P2-coffeecol`. |
 | ¿Qué parte del SRS es tuya? | La estructuración bajo norma IEEE 830-1998, la especificación de los requerimientos no funcionales ISO/IEC 25010 (`RNF-001` a `RNF-022`), la caracterización de los casos de uso y la trazabilidad completa de los 54 RF. |
-| ¿Los artefactos de esta entrega los hiciste tú solo? | **Sí.** Todos los artefactos de diseño de esta carpeta (`A1` a `A7`, incluyendo el diagrama de clases con patrones GoF, la arquitectura en 3 capas, la vista de componentes, la vista de despliegue y la matriz de trazabilidad) son de **mi autoría individual**. |
-| ¿Otro aprendiz usó o te compartió archivos de esta entrega? | No. Compartimos únicamente el insumo base del proyecto del equipo (`estiben08/cafe`); el diseño orientado a objetos, la selección de patrones GoF (*Strategy, Facade, Singleton*) y las vistas arquitectónicas de esta carpeta son individuales. |
+| ¿Los artefactos de esta entrega los hiciste tú solo? | **Sí.** Todos los artefactos de diseño de esta carpeta (`A1` a `A7`, incluyendo mi diagrama de 12 clases/interfaces con los patrones GoF *Strategy, Facade y Singleton*, la arquitectura en 3 capas, la vista de 7 componentes, la vista de despliegue en 4 nodos y la matriz de trazabilidad) son de **mi autoría individual**. |
+| ¿Otro aprendiz usó o te compartió archivos de esta entrega? | Compartimos únicamente el insumo SRS del equipo (`SRS_CoffeeCol_IEEE830_SENA_ADSO.docx`) y el código base de `estiben08/cafe`; el diseño orientado a objetos, la selección de patrones GoF (*Strategy, Facade, Singleton*) y las vistas arquitectónicas de esta carpeta son completamente individuales. |
 
 ## 3. Qué reutilicé, qué ajusté y qué hice nuevo
 
@@ -51,14 +51,14 @@ Construí desde cero la aplicación de los 3 patrones GoF (**Strategy** para liq
 - [x] A5 Vista de componentes: ≥ 5 componentes con interfaces (7 componentes)
 - [x] A6 Vista de despliegue: ≥ 3 nodos con artefactos y protocolos (4 nodos)
 - [x] A7 Matriz de trazabilidad análisis → diseño (100 % de los 54 RF y 12 clases trazadas)
-- [x] Fuente editable e imagen exportada de cada diagrama (`.drawio` + `.md` Mermaid + `.svg`)
+- [x] Fuente editable e imagen exportada de cada diagrama (`.drawio` + `.md` Mermaid + `.svg` + `.png`)
 
 ## 5. Historial de commits
 
 | Día | Qué avancé (mensaje del commit) |
 |---|---|
-| `2026-11-26` (Día 1) | `feat(G2-P1): ficha A1, diagrama clases A2, patrones GoF A3, arquitectura A4, componentes A5, despliegue A6 y matriz A7 CoffeeCol` |
-| `2026-11-27` (Día 2) | Verificación cruzada con lista de chequeo B7, refinamiento de trazabilidad y actualización de enlaces de commits |
+| `2026-11-26 / 2026-11-27` (Día 1 · Commit [`4bc6f02`](https://github.com/Juxnmp/ADSO-3413974/commit/4bc6f02)) | `feat(G2-P1): ficha A1, diagrama clases A2, patrones GoF A3, arquitectura A4, componentes A5, despliegue A6 y matriz A7 CoffeeCol` |
+| `2026-11-28` (Día 2) | Exportación de imágenes `.png` de las 4 vistas UML, verificación automática de consistencia A1↔A7 (`40/40 OK`) y enlace al SRS del equipo en `02-requirements` |
 
 ## 6. Uso de inteligencia artificial (declaración obligatoria)
 
