@@ -1,0 +1,156 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="760" viewBox="0 0 1280 760" font-family="Segoe UI, Arial, sans-serif">
+  <defs>
+    <marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 0 L 10 5 L 0 10 z" fill="#4E342E"/>
+    </marker>
+    <marker id="arrowGreen" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 0 L 10 5 L 0 10 z" fill="#166534"/>
+    </marker>
+    <filter id="shadow" x="-5%" y="-5%" width="110%" height="110%">
+      <feDropShadow dx="2" dy="3" stdDeviation="3" flood-color="#000000" flood-opacity="0.12"/>
+    </filter>
+  </defs>
+
+  <!-- Background -->
+  <rect width="1280" height="760" fill="#FAF7F5"/>
+
+  <!-- Header Banner -->
+  <rect x="0" y="0" width="1280" height="78" fill="#3E2723"/>
+  <text x="32" y="34" font-size="22" font-weight="bold" fill="#FFFFFF">ARQUITECTURA Y VISTA DE DESPLIEGUE EN PRODUCCIÓN · COFFEECOL / TANTICO CAFÉ (G3 · VARIANTE B)</text>
+  <text x="32" y="59" font-size="13" fill="#D7CCC8">Adaptado de G2-P1 (05-A6) · 2 Sedes (Neiva y Pitalito) · 120 usuarios / 30 concurrentes · Akamai/Linode 4 GB + MariaDB 11.4 LTS + Firebase Auth · SLA ≥ 99,5 %</text>
+
+  <!-- NODO 1: CLIENTES Y 2 SEDES -->
+  <g filter="url(#shadow)">
+    <rect x="30" y="115" width="285" height="430" rx="10" fill="#FFFFFF" stroke="#5D4037" stroke-width="2.5"/>
+    <rect x="30" y="115" width="285" height="42" rx="10" fill="#5D4037"/>
+    <text x="172" y="141" text-anchor="middle" font-size="14" font-weight="bold" fill="#FFFFFF">NODO 1 · CLIENTES Y 2 SEDES</text>
+  </g>
+  <text x="46" y="178" font-size="12" font-weight="bold" fill="#3E2723">Estaciones Físicas (Rubro B2-04/05):</text>
+  <rect x="46" y="190" width="253" height="82" rx="6" fill="#EFEBE9" stroke="#8D6E63"/>
+  <text x="58" y="210" font-size="12" font-weight="bold" fill="#3E2723">• Sede 1 (Neiva) y Sede 2 (Pitalito)</text>
+  <text x="58" y="229" font-size="11" fill="#4E342E">2× Lenovo IdeaPad Slim 3 (FT-HW-02)</text>
+  <text x="58" y="246" font-size="11" fill="#4E342E">16 GB RAM · 512 GB NVMe · Win 11 OEM</text>
+  <text x="58" y="263" font-size="11" fill="#4E342E">Operación Panel Admin SPA + Despachos</text>
+
+  <text x="46" y="298" font-size="12" font-weight="bold" fill="#3E2723">Compradores B2C (Hasta 30 conc.):</text>
+  <rect x="46" y="310" width="253" height="96" rx="6" fill="#EFEBE9" stroke="#8D6E63"/>
+  <text x="58" y="330" font-size="12" font-weight="bold" fill="#3E2723">• Navegadores Web (360–1920 px)</text>
+  <text x="58" y="349" font-size="11" fill="#4E342E">C1: Interfaz Tienda Bootstrap 5.3</text>
+  <text x="58" y="366" font-size="11" fill="#4E342E">Mapa SVG 37 municipios + Chart.js v4</text>
+  <text x="58" y="383" font-size="11" fill="#4E342E">Carrito persistente en localStorage</text>
+  <text x="58" y="399" font-size="11" fill="#4E342E">(Respuesta local ≤ 500 ms · RNF-002)</text>
+
+  <rect x="46" y="424" width="253" height="104" rx="6" fill="#FFF8E1" stroke="#F59E0B"/>
+  <text x="58" y="444" font-size="11.5" font-weight="bold" fill="#92400E">Política 3 Capas Estrictas (A4):</text>
+  <text x="58" y="463" font-size="11" fill="#78350F">• Cero acceso directo a BD (TCP 3306)</text>
+  <text x="58" y="480" font-size="11" fill="#78350F">• Todo tráfico cifrado HTTPS TLS 1.3</text>
+  <text x="58" y="497" font-size="11" fill="#78350F">• Recálculo obligatorio de totales en</text>
+  <text x="58" y="513" font-size="11" fill="#78350F">  servidor (RNF-006)</text>
+
+  <!-- NODO 2 & 3: VPS CLOUD AKAMAI/LINODE -->
+  <g filter="url(#shadow)">
+    <rect x="415" y="100" width="510" height="525" rx="12" fill="#FFFFFF" stroke="#1E3A8A" stroke-width="2.5"/>
+    <rect x="415" y="100" width="510" height="46" rx="12" fill="#1E3A8A"/>
+    <text x="670" y="122" text-anchor="middle" font-size="14" font-weight="bold" fill="#FFFFFF">VPS CLOUD · AKAMAI / LINODE 4 GB SHARED (MIAMI · SLA 99,99 %)</text>
+    <text x="670" y="139" text-anchor="middle" font-size="11.5" fill="#DBEAFE">Ubuntu Server 24.04 LTS · 2 vCPU · 4 GB RAM · 80 GB SSD · 4 TB · Rubro B2-06 ($116.000/mes)</text>
+  </g>
+
+  <!-- Firewall badge -->
+  <rect x="435" y="158" width="470" height="28" rx="5" fill="#FEF2F2" stroke="#DC2626"/>
+  <text x="670" y="176" text-anchor="middle" font-size="9.8" font-weight="bold" fill="#991B1B">FIREWALL: Solo TCP 443 (HTTPS) y TCP 22 (SSH) · TCP 3306 BLOQUEADO al exterior</text>
+
+  <!-- Subnodo 2: Aplicación -->
+  <rect x="435" y="198" width="470" height="215" rx="8" fill="#EFF6FF" stroke="#2563EB" stroke-width="1.8"/>
+  <text x="670" y="218" text-anchor="middle" font-size="11" font-weight="bold" fill="#1E40AF">NODO 2 · SERVIDOR APLICACIÓN (Apache 2.4 + PHP 8.5 + TLS 1.3 · FT-SW-01/02)</text>
+
+  <rect x="450" y="230" width="215" height="52" rx="6" fill="#FFFFFF" stroke="#3B82F6"/>
+  <text x="460" y="249" font-size="11" font-weight="bold" fill="#1E3A8A">C2: Middleware Auth &amp; JWT</text>
+  <text x="460" y="266" font-size="9.8" fill="#334155">HS256 (1 h) · bcrypt · Rate Limit 5/15m</text>
+
+  <rect x="675" y="230" width="215" height="52" rx="6" fill="#FFFFFF" stroke="#3B82F6"/>
+  <text x="685" y="249" font-size="11" font-weight="bold" fill="#1E3A8A">C3: Servicio Catálogo y Anuncios</text>
+  <text x="685" y="266" font-size="9.8" fill="#334155">products.php · announcements.php</text>
+
+  <rect x="450" y="290" width="215" height="52" rx="6" fill="#FFFFFF" stroke="#3B82F6"/>
+  <text x="460" y="309" font-size="11" font-weight="bold" fill="#1E3A8A">C4: CheckoutFacade + Strategy</text>
+  <text x="460" y="326" font-size="9.8" fill="#334155">IEstrategiaEnvio ($12k / $0 >$150k)</text>
+
+  <rect x="675" y="290" width="215" height="52" rx="6" fill="#FFFFFF" stroke="#3B82F6"/>
+  <text x="685" y="309" font-size="11" font-weight="bold" fill="#1E3A8A">C5: Fidelización &amp; C6: Reportes</text>
+  <text x="685" y="326" font-size="9.8" fill="#334155">Puntos/Cupones · KPIs CSV/PDF (Dompdf)</text>
+
+  <rect x="450" y="350" width="440" height="50" rx="6" fill="#DBEAFE" stroke="#1D4ED8"/>
+  <text x="670" y="370" text-anchor="middle" font-size="11" font-weight="bold" fill="#1E3A8A">C7: Gestor de Persistencia PDO (Patrón Singleton ConexionPdo)</text>
+  <text x="670" y="388" text-anchor="middle" font-size="9.5" fill="#1E40AF">Sentencias preparadas PDO · Transacciones ACID (commit/rollBack) · Secretos en .env</text>
+
+  <!-- Subnodo 3: Base de Datos -->
+  <rect x="435" y="452" width="470" height="156" rx="8" fill="#ECFDF5" stroke="#059669" stroke-width="1.8"/>
+  <text x="670" y="474" text-anchor="middle" font-size="11.2" font-weight="bold" fill="#065F46">NODO 3 · BASE DE DATOS RELACIONAL (MariaDB 11.4 LTS · InnoDB · 3FN)</text>
+  <text x="448" y="494" font-size="10.2" fill="#047857">• Actualizado desde MariaDB 10.4 (EOL jun 2024) a 11.4 LTS (soporte hasta mayo 2029)</text>
+  <text x="448" y="514" font-size="10.2" fill="#047857">• Esquema coffeecol: 10 tablas 3FN · 9 FOREIGN KEY (ON DELETE) · 17 CHECK · utf8mb4</text>
+  <text x="448" y="534" font-size="10.2" fill="#047857">• max_connections ≥ 150 (5× pico 30 conc.) · innodb_buffer_pool_size ≥ 1024 MB</text>
+  <text x="448" y="554" font-size="10.2" fill="#047857">• Respaldo automático: mysqldump --single-transaction diario 02:00 a. m. + Linode Backups</text>
+  <text x="448" y="574" font-size="10.2" font-weight="bold" fill="#065F46">• Compromiso ANS: RPO ≤ 24 horas · RTO ≤ 30 minutos (simulacro mensual)</text>
+
+  <!-- Arrow C7 -> Nodo 3 -->
+  <line x1="670" y1="413" x2="670" y2="449" stroke="#166534" stroke-width="2.5" marker-end="url(#arrowGreen)"/>
+  <rect x="572" y="418" width="196" height="22" rx="4" fill="#DCFCE7" stroke="#16A34A"/>
+  <text x="670" y="433" text-anchor="middle" font-size="11" font-weight="bold" fill="#166534">PDO TCP 3306 (127.0.0.1)</text>
+
+  <!-- NODO 4: SERVICIOS CLOUD EXTERNOS -->
+  <g filter="url(#shadow)">
+    <rect x="995" y="115" width="255" height="225" rx="10" fill="#FFFFFF" stroke="#B45309" stroke-width="2.2"/>
+    <rect x="995" y="115" width="255" height="40" rx="10" fill="#B45309"/>
+    <text x="1122" y="140" text-anchor="middle" font-size="13" font-weight="bold" fill="#FFFFFF">NODO 4 · FIREBASE AUTH</text>
+  </g>
+  <text x="1010" y="176" font-size="11.5" font-weight="bold" fill="#78350F">Google Identity Platform</text>
+  <text x="1010" y="196" font-size="11" fill="#451A03">• Google Sign-In OAuth 2.0 (RF-023)</text>
+  <text x="1010" y="214" font-size="11" fill="#451A03">• Magic Link correo (RF-024)</text>
+  <text x="1010" y="232" font-size="11" fill="#451A03">• Tramo gratuito ≤ 50.000 MAU/mes</text>
+  <text x="1010" y="250" font-size="11" fill="#451A03">  (Variante B: ~2.400 MAU = $0 COP)</text>
+  <text x="1010" y="272" font-size="11" fill="#92400E">• Degradación controlada (RNF-014):</text>
+  <text x="1010" y="289" font-size="11" fill="#92400E">  catálogo sigue operando ante caída.</text>
+  <text x="1010" y="314" font-size="11" font-weight="bold" fill="#78350F">Rubro B2-02: $0 COP / 36 meses</text>
+
+  <!-- NODO 5 AUX: BACKUPS + MONITOREO -->
+  <g filter="url(#shadow)">
+    <rect x="995" y="380" width="255" height="228" rx="10" fill="#FFFFFF" stroke="#0F766E" stroke-width="2.2"/>
+    <rect x="995" y="380" width="255" height="40" rx="10" fill="#0F766E"/>
+    <text x="1122" y="405" text-anchor="middle" font-size="13" font-weight="bold" fill="#FFFFFF">MONITOREO Y BACKUPS</text>
+  </g>
+  <text x="1010" y="442" font-size="11.5" font-weight="bold" fill="#115E59">1. Monitor Sintético Externo</text>
+  <text x="1010" y="460" font-size="11" fill="#134E4A">• Sonda HTTPS cada 5 min 24/7</text>
+  <text x="1010" y="478" font-size="11" fill="#134E4A">• Audita ANS ≥ 99,5 % (≤ 216 min/m)</text>
+  <text x="1010" y="496" font-size="11" fill="#134E4A">• Rubro B2-07 ($240.000/año)</text>
+  <text x="1010" y="524" font-size="11.5" font-weight="bold" fill="#115E59">2. Almacén Linode Backups</text>
+  <text x="1010" y="542" font-size="11" fill="#134E4A">• Snapshots automáticos fuera de nodo</text>
+  <text x="1010" y="560" font-size="11" fill="#134E4A">• Retención 14 días cifrados</text>
+  <text x="1010" y="578" font-size="11" fill="#134E4A">• Incluido en B2-06 ($5 USD/mes)</text>
+
+  <!-- CONNECTIONS -->
+  <!-- Nodo 1 -> Nodo 2 -->
+  <line x1="315" y1="295" x2="412" y2="295" stroke="#4E342E" stroke-width="2.5" marker-end="url(#arrow)" marker-start="url(#arrow)"/>
+  <rect x="322" y="264" width="84" height="42" rx="4" fill="#EFEBE9" stroke="#5D4037"/>
+  <text x="364" y="281" text-anchor="middle" font-size="10.5" font-weight="bold" fill="#3E2723">HTTPS 443</text>
+  <text x="364" y="297" text-anchor="middle" font-size="10" fill="#5D4037">REST JSON</text>
+
+  <!-- Nodo 2 -> Nodo 4 (Firebase) -->
+  <line x1="925" y1="230" x2="992" y2="230" stroke="#4E342E" stroke-width="2.5" marker-end="url(#arrow)" marker-start="url(#arrow)"/>
+  <text x="958" y="218" text-anchor="middle" font-size="10" font-weight="bold" fill="#78350F">HTTPS 443</text>
+  <text x="958" y="246" text-anchor="middle" font-size="9.5" fill="#78350F">OAuth/JWT</text>
+
+  <!-- Monitoreo -> Nodo 2 -->
+  <line x1="995" y1="455" x2="928" y2="455" stroke="#0F766E" stroke-width="2.2" stroke-dasharray="6,3" marker-end="url(#arrowGreen)"/>
+  <text x="960" y="445" text-anchor="middle" font-size="9.5" font-weight="bold" fill="#0F766E">HTTPS 443</text>
+
+  <!-- Nodo 3 -> Backups -->
+  <line x1="925" y1="548" x2="992" y2="548" stroke="#0F766E" stroke-width="2.2" marker-end="url(#arrowGreen)"/>
+  <text x="958" y="538" text-anchor="middle" font-size="9.5" font-weight="bold" fill="#0F766E">Snapshot</text>
+  <text x="958" y="563" text-anchor="middle" font-size="9.5" fill="#0F766E">02:00 a.m.</text>
+
+  <!-- Footer legend -->
+  <rect x="30" y="655" width="1220" height="78" rx="8" fill="#EFEBE9" stroke="#BCAAA4"/>
+  <text x="50" y="681" font-size="12.5" font-weight="bold" fill="#3E2723">Trazabilidad Arquitectura ↔ Presupuesto (B2) ↔ Especificaciones (P1):</text>
+  <text x="50" y="702" font-size="11.5" fill="#4E342E">• Nodo 1 → B2-04/05 ($4.200.000) · Nodos 2 y 3 → B2-01/03/06/07/09 (Desarrollo + Dominio .co + Akamai/Linode + Monitoreo + Soporte) · Nodo 4 → B2-02 ($0 COP).</text>
+  <text x="50" y="721" font-size="11.5" fill="#4E342E">• Oferta Año 1 con IVA: $43.482.600 COP (62,12 % del tope de $70.000.000 COP de la Variante B) · Autor: @Juxnmp · Ficha 3413974 · ADSO · 2026-12-03.</text>
+</svg>
