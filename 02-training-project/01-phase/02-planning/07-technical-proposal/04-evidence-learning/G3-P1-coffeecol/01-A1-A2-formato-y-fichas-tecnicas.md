@@ -1,7 +1,7 @@
 # A1 y A2 · Formato Propio de Ficha Técnica (14 Campos) y 4 Fichas Técnicas Diligenciadas · CoffeeCol / Tantico Café
 
 **Competencia 220501094 · RAP 593060 · Criterios C1 (Peso 15) y C2 (Peso 20)**  
-**Variante del escenario aplicada (Anexo A de `Rubricas_G3.md`):** **Variante B** (120 usuarios registrados activos / operadores por sede, **30 usuarios concurrentes en hora pico**, **2 sedes operativas** en Neiva y Pitalito — Huila, **disponibilidad mensual objetivo de 99,5 %** y **tope de presupuesto de primer año de $70.000.000 COP**, TRM de referencia $4.000 COP/USD). *(Nota: Las hojas de cálculo `.xlsx` incluyen selector paramétrico para las variantes A, B, C y D).*
+**Variante del escenario aplicada (Anexo A de `Rubricas_G3.md`):** **Variante B** (adoptada explícitamente como supuesto individual dado que el instructor no asignó variante por aprendiz y el compañero de equipo `@joanvargas130204` trabajó la Variante A): 120 usuarios registrados activos / operadores por sede, **30 usuarios concurrentes en hora pico**, **2 sedes operativas** en Neiva y Pitalito — Huila, **disponibilidad mensual objetivo de 99,5 %** y **tope de presupuesto de primer año de $70.000.000 COP**, TRM de referencia $4.000 COP/USD. *(Nota: Las hojas de cálculo `.xlsx` incluyen selector paramétrico para las variantes A, B, C y D).*
 
 ---
 
@@ -66,10 +66,10 @@ Este formato propio se diseñó tomando como referente estructural los estándar
 
 | Campo | Contenido Diligenciado |
 |---|---|
-| **1. Código y Versión** | `FT-SW-02` · Versión 1.0 · Fecha: `2026-11-26` |
-| **2. Nombre del Componente** | Pila de Software Base de Servidor: **Servidor HTTP + Intérprete Backend Orientado a Objetos + Motor de Base de Datos Relacional Transaccional** |
+| **1. Código y Versión** | `FT-SW-02` · Versión 1.1 · Fecha: `2026-12-03` |
+| **2. Nombre del Componente** | Pila de Software Base de Servidor: **Servidor HTTP + Intérprete Backend Orientado a Objetos + Motor de Base de Datos Relacional Transaccional LTS** |
 | **3. Categoría y Nodo** | **Software de Base / Plataforma de Ejecución** · Alojado en `Nodo 2 (Aplicación)` y `Nodo 3 (Base de Datos)` |
-| **4. Descripción y Propósito** | Entorno de tiempo de ejecución encargado de procesar peticiones HTTPS REST, ejecutar la lógica POO del backend, gestionar variables de entorno y almacenar transaccionalmente las 10 tablas normalizadas en 3FN del esquema `coffeecol`. |
+| **4. Descripción y Propósito** | Entorno de tiempo de ejecución encargado de procesar peticiones HTTPS REST, ejecutar la lógica POO del backend, gestionar variables de entorno y almacenar transaccionalmente las 10 tablas normalizadas en 3FN del esquema `coffeecol`. En desarrollo local (XAMPP) se probó sobre MariaDB 10.4 / MySQL 8.0, pero para producción a 36 meses se especifica actualización obligatoria a **rama LTS con soporte activo hasta 2029 (MariaDB 11.4 LTS)**, dado que la rama 10.4 alcanzó su fin de vida (EOL) en junio de 2024. |
 | **5. Cantidad y Unidad** | **1 entorno de producción** + **1 entorno local de desarrollo/pruebas** para las 2 sedes del proyecto (Variante B). |
 | **7. Normas y Estándares** | SQL ANSI/ISO 9075, ACID Transactions, HTTP/1.1 y HTTP/2 (RFC 9110), TLS 1.3 (RFC 8446), PSR-4 Autoloading (PHP-FIG) y UTF-8 (`utf8mb4`). |
 | **8. Compatibilidad** | Compatible con sistemas operativos Linux de 64 bits (x86_64 / ARM64) y Windows de 64 bits; soporte para extensiones `pdo_mysql`, `openssl`, `mbstring`, `json` y `curl`. |
