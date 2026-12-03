@@ -34,23 +34,27 @@
 
 ## 3. Resumen de Costos a 12 y 36 Meses (Directos/Indirectos y Únicos/Recurrentes — Hoja `3_Estimacion_12_y_36_Meses`)
 
-| Código | Rubro / Concepto | Tipo | Periodicidad | Cantidad (Variante B) | Costo Unitario (COP) | Costo Año 1 / 12 Meses (COP) | Costo Total 36 Meses (COP) |
-|---|---|---|---|---|---|---|---|
-| **CE-01** | Talento Humano de Desarrollo e Implementación (368 h PERT) | Directo | Único | 1 proyecto | $15.480.000 | **$15.480.000** | **$15.480.000** |
-| **CE-02** | Equipos Portátiles de Operación para Sedes (`FT-HW-02`, 1 por sede) | Directo | Único | 2 equipos (2 sedes) | $2.450.000 | **$4.900.000** | **$4.900.000** |
-| **CE-03** | Servidor VPS Cloud (2 vCPU, 4 GB RAM, 80 GB NVMe + Backups 14d `FT-HW-01`) | Directo | Recurrente (Mensual) | 12 / 36 meses | $96.000/mes | **$1.152.000** | **$3.456.000** |
-| **CE-04** | Dominio Oficial `.co` + Renovación Anual y SSL/TLS (`FT-SW-02`) | Directo | Recurrente (Anual) | 1 / 3 años | $140.000/año | **$140.000** | **$420.000** |
-| **CE-05** | Licencias Software Base (Ubuntu, Apache, PHP 8.5, MariaDB, Firebase <50k MAU) | Directo | Recurrente (Anual) | 1 lote | $0 | **$0** | **$0** |
-| **CE-06** | Soporte Técnico, Monitoreo SLA 99,5 % y Simulacro Mensual de Restauración | Directo | Recurrente (Mensual) | 12 / 36 meses | $320.000/mes | **$3.840.000** | **$11.520.000** |
-| **CE-07** | Capacitación a Operadores y Manuales Técnicos/Usuario (2 Sedes) | Directo | Único | 2 sedes | $350.000/sede | **$700.000** | **$700.000** |
-| **CE-08** | Gestión Ágil del Proyecto (Scrum/Kanban), QA Documental y Gastos Indirectos | Indirecto | Único | 1 global | $1.200.000 | **$1.200.000** | **$1.200.000** |
-| | **SUBTOTAL COSTOS ESTIMADOS (SIN CONTINGENCIA NI IVA)** | | | | | **$27.412.000** | **$37.676.000** |
-| | **Reserva de Contingencia (Suma de Valores Esperados de Riesgos EMV = 6,60 %)** | | | | | **$1.810.000** | **$2.715.000** |
-| | **SUBTOTAL CON CONTINGENCIA** | | | | | **$29.222.000** | **$40.391.000** |
-| | **IVA (19 % sobre Subtotal con Contingencia · Anexo D)** | | | | | **$5.552.180** | **$7.674.290** |
-| | **COSTO TOTAL ESTIMADO CON IVA** | | | | | **$34.774.180 COP** | **$48.065.290 COP** |
+Todos los precios están expresados en pesos colombianos (COP) **antes de IVA**, aplicando el **IVA del 19 % únicamente al final** sobre *(Subtotal + Contingencia)* conforme al Anexo D de `Rubricas_G3.md`, con TRM de referencia **$4.000 COP/USD** y precios públicos reales verificados el `2026-12-03` (100 % consistentes con el comparativo `B1` y el presupuesto `B2` del Producto 2):
 
-- **Verificación contra el Tope de la Variante B ($70.000.000 COP en el primer año):** El costo total del primer año (**$34.774.180 COP**, e incluso el precio de venta comercial con margen del 20 % en el Producto 2 que asciende a **$43.467.725 COP con IVA**) se mantiene **más de $26.500.000 COP por debajo del tope de $70.000.000 COP** de la Variante B.
+| Código | Categoría | Rubro / Concepto | Tipo | Periodicidad | Cantidad (Variante B) | Costo Unitario sin IVA (COP) | Costo Año 1 / 12 Meses (COP) | Costo Total 36 Meses (COP) |
+|---|---|---|---|---|---|---|---|---|
+| **CE-01** | Talento Humano | Desarrollo e Ingeniería de Software (368 h PERT — Hoja 2) | Directo | Único | 1 proyecto | $15.480.000 | **$15.480.000** | **$15.480.000** |
+| **CE-02** | Licencias | Software Base Open Source (Ubuntu 24.04 LTS, Apache 2.4, PHP 8.5, MariaDB 11.4 LTS) + Firebase Auth (<50k MAU) | Directo | Recurrente (Anual) | 1 / 3 años | $0 | **$0** | **$0** |
+| **CE-03** | Licencias | Dominio oficial `.co` (`tanticocafe.co`) + SSL Let's Encrypt (`FT-SW-02`) | Directo | Recurrente (Anual) | 1 / 3 años | $140.000/año | **$140.000** | **$420.000** |
+| **CE-04** | Hardware | 2 Portátiles Lenovo IdeaPad Slim 3 16GB/512GB NVMe (`FT-HW-02`, Alkosto $2.368.070 IVA incl. → base sin IVA) | Directo | Único | 2 equipos (2 sedes) | $1.990.000 | **$3.980.000** | **$3.980.000** |
+| **CE-05** | Hardware | 2 Kits periféricos y bases refrigerantes para operación en 2 sedes (base sin IVA) | Directo | Único | 2 kits (2 sedes) | $110.000 | **$220.000** | **$220.000** |
+| **CE-06** | Nube y Operación | Servidor VPS Cloud Akamai/Linode 4 GB Shared (2 vCPU, 4 GB, 80 GB SSD) + Linode Backups (`$29 USD/mes × $4.000`) | Directo | Recurrente (Mensual) | 12 / 36 meses | $116.000/mes | **$1.392.000** | **$4.176.000** |
+| **CE-07** | Nube y Operación | Monitoreo sintético externo 24/7 para verificación de disponibilidad 99,5 % | Directo | Recurrente (Mensual) | 12 / 36 meses | $20.000/mes | **$240.000** | **$720.000** |
+| **CE-08** | Capacitación y Soporte | Capacitación a operadores y manuales técnicos/usuario (2 sedes) | Directo | Único | 2 sedes | $350.000/sede | **$700.000** | **$700.000** |
+| **CE-09** | Capacitación y Soporte | Soporte técnico, parches seguridad y simulacro mensual de restauración (8 h/mes) | Directo | Recurrente (Mensual) | 12 / 36 meses | $320.000/mes | **$3.840.000** | **$11.520.000** |
+| **CE-10** | Gestión Indirecta | Gestión ágil Scrum/Kanban, QA documental y gastos administrativos indirectos | Indirecto | Único | 1 global | $1.200.000 | **$1.200.000** | **$1.200.000** |
+| | | **SUBTOTAL COSTOS ESTIMADOS (SIN CONTINGENCIA NI IVA)** *(Directos: $25.992.000 · Indirectos: $1.200.000 · Únicos: $21.580.000 · Recurrentes: $5.612.000)* | | | | | **$27.192.000** | **$38.416.000** |
+| | Contingencia | **Reserva de Contingencia (Suma exacta EMV de 6 riesgos en B3 = 7,50 % sobre subtotal Año 1)** | | | | | **$2.040.000** | **$2.980.000** |
+| | | **TOTAL COSTO BASE CON CONTINGENCIA (SIN IVA)** | | | | | **$29.232.000** | **$41.396.000** |
+| | Impuestos | **IVA (19 % sobre Subtotal con Contingencia · Anexo D)** | | | | | **$5.554.080** | **$7.865.240** |
+| | | **COSTO TOTAL ESTIMADO CON IVA (12 y 36 MESES)** | | | | | **$34.786.080 COP** | **$49.261.240 COP** |
+
+- **Verificación contra el Tope de la Variante B ($70.000.000 COP en el primer año):** El costo total del primer año (**$34.786.080 COP**, con rango preliminar `-10 % / +15 %` entre **$31.307.472** y **$40.003.992 COP**), e incluso el precio de venta comercial con **margen del 20 % sobre el precio** en el Producto 2 (**$43.482.600 COP con IVA**), cumple holgadamente quedando **$26.517.400 COP por debajo del tope de $70.000.000 COP** (62,12 % de uso del tope).
 
 ---
 
