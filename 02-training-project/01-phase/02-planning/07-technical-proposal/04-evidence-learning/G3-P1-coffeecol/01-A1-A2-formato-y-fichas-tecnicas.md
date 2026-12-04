@@ -34,7 +34,7 @@ Este formato propio se diseñó tomando como referente estructural los estándar
 
 | Campo | Contenido Diligenciado |
 |---|---|
-| **1. Código y Versión** | `FT-SW-01` · Versión 1.0 · Fecha: `2026-11-26` |
+| **1. Código y Versión** | `FT-SW-01` · Versión 1.1 · Fecha: `2026-12-04` *(actualizada tras validación B5 Ajuste A-1)* |
 | **2. Nombre del Componente** |Aplicación Web de Comercio Electrónico, Trazabilidad de Origen y Fidelización por Puntos **CoffeeCol / Tantico Café** |
 | **3. Categoría y Nodo** | **Software / Aplicación Propia a Medida** · Alojada en `Nodo 2 (Servidor de Aplicación)` y ejecutada en `Nodo 1 (Navegador Cliente)` |
 | **4. Descripción y Propósito** | Sistema web en 3 capas que gestiona el catálogo de 25 cafés especiales en 5 categorías, mapa vectorial SVG de 37 municipios del Huila, carrito persistente, checkout transaccional con recálculo en servidor, club de puntos (niveles Espresso/Plata/Oro) y panel administrativo con 4 gráficos analíticos y exportación CSV/PDF. |
@@ -42,7 +42,7 @@ Este formato propio se diseñó tomando como referente estructural los estándar
 | **7. Normas y Estándares** | ISO/IEC 25010:2011 (calidad de software), ISO/IEC/IEEE 29148:2018, W3C HTML5/CSS3, RFC 7519 (JWT HS256), Ley 1581 de 2012 (Habeas Data) y Ley 527 de 1999 (Comercio Electrónico). |
 | **8. Compatibilidad** | Navegadores con motor Chromium, Gecko y WebKit (últimas 2 versiones estables) en resoluciones de 360 px a 1920 px; backend compatible con intérprete PHP ≥ 8.2/8.5, extensión PDO MySQL y protocolo OAuth 2.0. |
 | **9. Licenciamiento** | **Licencia de desarrollo a medida con cesión patrimonial al cliente (*Tantico Café*)** o licencia MIT declarada sobre el repositorio del proyecto, cumpliendo la Ley 23 de 1982 y Decisión Andina 351 de 1993. |
-| **10. Garantía y Soporte** | **6 meses de garantía correctiva** sin costo adicional tras el paso a producción; atención de incidentes críticos en ≤ 4 horas y disponibilidad mensual comprometida de **99,5 %** (Variante B). |
+| **10. Garantía y Soporte** | **6 meses de garantía correctiva** sin costo adicional tras el paso a producción + **10 horas mensuales de soporte técnico y mantenimiento preventivo** para las 2 sedes *(ajustado de 8 a 10 h/mes tras validación B5 `A-1`)*; atención de incidentes críticos en ≤ 4 horas y disponibilidad mensual comprometida de **99,5 %** (Variante B). |
 | **11. Seguridad y Datos** | Contraseñas administrativas con hash y sal (`bcrypt` costo 10), tokens JWT HS256 con expiración de 3600 s, bloqueo de IP tras 5 intentos fallidos en 900 s y recálculo obligatorio de precios en servidor. |
 | **12. Entregables** | Código fuente completo en repositorio Git, script DDL `04-B5-script-sql-coffeecol.sql` en 3FN, manual técnico/usuario y acta de pruebas funcionales sobre los 54 RF. |
 | **13. Observaciones** | El alcance actual registra pedidos y puntos de fidelización sin cobro financiero en pasarela bancaria externa (fuera del alcance de la v1.0 según SRS sección 1.2). |

@@ -9,7 +9,7 @@
 | Ficha | 3413974 |
 | Variante del escenario asignada (A, B, C o D) | **Variante B** (supuesto individual declarado — el instructor no asignó variante por aprendiz y el compañero `@joanvargas130204` eligió la Variante A): 120 usuarios totales, 30 concurrentes en pico, 2 sedes, 99,5 % disponibilidad mensual, tope primer año $70.000.000 COP |
 | Caso de estudio (nombre del proyecto de mi fork) | **CoffeeCol / Tantico Café** — Plataforma web de comercio electrónico y fidelización para café especial del Huila (`https://github.com/estiben08/cafe`) |
-| Fecha de la última actualización | `2026-12-03` |
+| Fecha de la última actualización | `2026-12-04` |
 | Plazo de entrega | A más tardar el sábado 5 de diciembre de 2026 a las 6:00 a. m. |
 
 ## 2. Qué reutilicé de mi trabajo del año
@@ -54,8 +54,9 @@
 | Fecha | Qué hice ese día | Commits |
 |---|---|---|
 | `2026-11-26` | Construcción del formato A1 (14 campos), las 4 fichas técnicas A2, los 5 referentes normativos A3, el dimensionamiento de licencias A4, los 7 parámetros técnicos A5 y el borrador inicial del libro Excel A6. | Commit [`f1a7653`](https://github.com/Juxnmp/ADSO-3413974/commit/f1a7653) |
-| `2026-12-03` | Actualización de `FT-SW-02` y `A4` a **MariaDB 11.4 LTS** (soporte activo hasta 2029 frente a 10.4 EOL), verificación oficial de enlaces normativos en `A3` y adición del costo de reemplazo de librerías (Anexo D). | Commit 2 en `G3-P1-coffeecol` |
-| `2026-12-03` | Sincronización peso a peso de `05-A6-estimacion-economica-coffeecol.xlsx` y `.md` con los precios reales verificados de Akamai/Linode y Alkosto (`B1` y `B2`), validando fórmulas vivas y cumplimiento del tope Variante B. | Commit 3 en `G3-P1-coffeecol` |
+| `2026-12-03` | Actualización de `FT-SW-02` y `A4` a **MariaDB 11.4 LTS** (soporte activo hasta 2029 frente a 10.4 EOL), verificación oficial de enlaces normativos en `A3` y adición del costo de reemplazo de librerías (Anexo D). | Commit [`280416f`](https://github.com/Juxnmp/ADSO-3413974/commit/280416f) |
+| `2026-12-03` | Sincronización peso a peso de `05-A6-estimacion-economica-coffeecol.xlsx` y `.md` con los precios reales verificados de Akamai/Linode y Alkosto (`B1` y `B2`), validando fórmulas vivas y cumplimiento del tope Variante B. | Commit [`e134491`](https://github.com/Juxnmp/ADSO-3413974/commit/e134491) |
+| `2026-12-04` | Propagación a `FT-SW-01` y `05-A6` (v1.1) de los ajustes reales acordados en el acta de validación `B5` (`A-1` soporte de 8 a 10 h/mes y `A-2` contingencia de 7 riesgos = `$2.280.000`). | Commit Día 3 en `G3-P1-coffeecol` |
 
 ## 7. Fuentes consultadas
 

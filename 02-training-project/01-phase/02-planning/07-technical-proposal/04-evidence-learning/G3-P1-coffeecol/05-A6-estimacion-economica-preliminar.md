@@ -46,15 +46,15 @@ Todos los precios están expresados en pesos colombianos (COP) **antes de IVA**,
 | **CE-06** | Nube y Operación | Servidor VPS Cloud Akamai/Linode 4 GB Shared (2 vCPU, 4 GB, 80 GB SSD) + Linode Backups (`$29 USD/mes × $4.000`) | Directo | Recurrente (Mensual) | 12 / 36 meses | $116.000/mes | **$1.392.000** | **$4.176.000** |
 | **CE-07** | Nube y Operación | Monitoreo sintético externo 24/7 para verificación de disponibilidad 99,5 % | Directo | Recurrente (Mensual) | 12 / 36 meses | $20.000/mes | **$240.000** | **$720.000** |
 | **CE-08** | Capacitación y Soporte | Capacitación a operadores y manuales técnicos/usuario (2 sedes) | Directo | Único | 2 sedes | $350.000/sede | **$700.000** | **$700.000** |
-| **CE-09** | Capacitación y Soporte | Soporte técnico, parches seguridad y simulacro mensual de restauración (8 h/mes) | Directo | Recurrente (Mensual) | 12 / 36 meses | $320.000/mes | **$3.840.000** | **$11.520.000** |
+| **CE-09** | Capacitación y Soporte | Soporte técnico, parches seguridad y simulacro mensual de restauración (10 h/mes · Ajuste B5 `A-1`) | Directo | Recurrente (Mensual) | 12 / 36 meses | $400.000/mes | **$4.800.000** | **$14.400.000** |
 | **CE-10** | Gestión Indirecta | Gestión ágil Scrum/Kanban, QA documental y gastos administrativos indirectos | Indirecto | Único | 1 global | $1.200.000 | **$1.200.000** | **$1.200.000** |
-| | | **SUBTOTAL COSTOS ESTIMADOS (SIN CONTINGENCIA NI IVA)** *(Directos: $25.992.000 · Indirectos: $1.200.000 · Únicos: $21.580.000 · Recurrentes: $5.612.000)* | | | | | **$27.192.000** | **$38.416.000** |
-| | Contingencia | **Reserva de Contingencia (Suma exacta EMV de 6 riesgos en B3 = 7,50 % sobre subtotal Año 1)** | | | | | **$2.040.000** | **$2.980.000** |
-| | | **TOTAL COSTO BASE CON CONTINGENCIA (SIN IVA)** | | | | | **$29.232.000** | **$41.396.000** |
-| | Impuestos | **IVA (19 % sobre Subtotal con Contingencia · Anexo D)** | | | | | **$5.554.080** | **$7.865.240** |
-| | | **COSTO TOTAL ESTIMADO CON IVA (12 y 36 MESES)** | | | | | **$34.786.080 COP** | **$49.261.240 COP** |
+| | | **SUBTOTAL COSTOS ESTIMADOS (SIN CONTINGENCIA NI IVA)** *(Directos: $26.952.000 · Indirectos: $1.200.000 · Únicos: $21.580.000 · Recurrentes: $6.572.000)* | | | | | **$28.152.000** | **$41.296.000** |
+| | Contingencia | **Reserva de Contingencia (Suma exacta EMV de 7 riesgos en v1.1 = 8,10 % sobre subtotal Año 1 · Ajuste B5 `A-2`)** | | | | | **$2.280.000** | **$3.460.000** |
+| | | **TOTAL COSTO BASE CON CONTINGENCIA (SIN IVA)** | | | | | **$30.432.000** | **$44.756.000** |
+| | Impuestos | **IVA (19 % sobre Subtotal con Contingencia · Anexo D)** | | | | | **$5.782.080** | **$8.503.640** |
+| | | **COSTO TOTAL ESTIMADO CON IVA (12 y 36 MESES · v1.1)** | | | | | **$36.214.080 COP** | **$53.259.640 COP** |
 
-- **Verificación contra el Tope de la Variante B ($70.000.000 COP en el primer año):** El costo total del primer año (**$34.786.080 COP**, con rango preliminar `-10 % / +15 %` entre **$31.307.472** y **$40.003.992 COP**), e incluso el precio de venta comercial con **margen del 20 % sobre el precio** en el Producto 2 (**$43.482.600 COP con IVA**), cumple holgadamente quedando **$26.517.400 COP por debajo del tope de $70.000.000 COP** (62,12 % de uso del tope).
+- **Verificación contra el Tope de la Variante B ($70.000.000 COP en el primer año):** El costo total del primer año (**$36.214.080 COP**, con rango preliminar `-10 % / +15 %` entre **$32.592.672** y **$41.646.192 COP**), e incluso el precio de venta comercial v1.1 con **margen del 20 % sobre el precio** en el Producto 2 (**$45.267.600 COP con IVA**), cumple holgadamente quedando **$24.732.400 COP por debajo del tope de $70.000.000 COP** (64,67 % de uso del tope).
 
 ---
 
