@@ -73,6 +73,8 @@ for fn in [
     "05-B5-acta-validacion.md",
     "06-B6-contrato-terminos-referencia-ans.md",
     "07-B7-propuesta-v1.1-control-cambios.md",
+    "07-B7-propuesta-v1.1-control-cambios.docx",
+    "07-B7-propuesta-v1.1-control-cambios.pdf",
     "README.md",
 ]:
     chk(f"G3-P2: existe {fn}", os.path.exists(os.path.join(P2, fn)), fn)
@@ -86,9 +88,12 @@ for sheet_name in ("1_Cat1_VPS_Cloud", "2_Cat2_Portatiles_2_Sedes"):
     chk(f"G3-P2 B1 ({sheet_name}): fórmulas de TCO a 36 m y puntaje ponderado",
         str(ws["D8"].value).startswith("=") and str(ws["D16"].value).startswith("=") and str(ws["F16"].value).startswith("="))
 
-# 6. Excel B2 fórmulas vivas + margen + IVA + contingencia ligada a riesgos
+# 6. Excel B2 fórmulas vivas + margen + IVA + contingencia ligada a 7 riesgos v1.1
 wb_b2 = openpyxl.load_workbook(os.path.join(P2, "02-B2-presupuesto-coffeecol.xlsx"), data_only=False)
 ws_b2 = wb_b2["2_Presupuesto_SW_HW"]
+ws_r  = wb_b2["1_Riesgos_Contingencia"]
+chk("G3-P2 B2: 7 riesgos (R1..R7) con fórmulas EMV en 1_Riesgos_Contingencia",
+    all(str(ws_r[f"F{r}"].value).startswith("=") for r in range(3, 10)))
 chk("G3-P2 B2: contingencia ligada por fórmula a 1_Riesgos_Contingencia",
     "1_Riesgos_Contingencia" in str(ws_b2["J14"].value))
 chk("G3-P2 B2: precio de venta usa margen sobre precio =Costo/(1-margen)",
@@ -105,10 +110,23 @@ pdf_b4 = fitz.open(os.path.join(P2, "04-B4-presentacion-negociacion.pdf"))
 p_b4 = len(pdf_b4); pdf_b4.close()
 chk("G3-P2 B4: Presentación tiene entre 8 y 12 diapositivas", 8 <= p_b4 <= 12, f"{p_b4} diapositivas")
 
-# 8. Coherencia de cifra final $43.482.600 entre B2.md, B3.md, B4.md y B6.md
-for fn in ("02-B2-presupuesto-coffeecol.md", "03-B3-propuesta-tecnica-v1.0.md", "04-B4-presentacion-guion-10-min.md", "06-B6-contrato-terminos-referencia-ans.md"):
-    txt = rd(P2, fn)
-    chk(f"G3-P2 coherencia: {fn} coincide en $43.482.600", "43.482.600" in txt)
+# 8. Coherencia v1.0 ($43.482.600 en B3/B4) y v1.1 ($45.267.600 propagado en A6, B2, B5, B6 y B7)
+for fn in ("03-B3-propuesta-tecnica-v1.0.md", "04-B4-presentacion-guion-10-min.md"):
+    chk(f"G3-P2 v1.0: {fn} mantiene línea base $43.482.600", "43.482.600" in rd(P2, fn))
+
+for fn in ("02-B2-presupuesto-coffeecol.md", "05-B5-acta-validacion.md", "06-B6-contrato-terminos-referencia-ans.md", "07-B7-propuesta-v1.1-control-cambios.md"):
+    chk(f"G3-P2 v1.1: {fn} propaga oferta v1.1 $45.267.600", "45.267.600" in rd(P2, fn))
+
+chk("G3-P1↔P2 v1.1: A6 propaga oferta v1.1 $45.267.600 y 10 h/mes",
+    "45.267.600" in rd(P1, "05-A6-estimacion-economica-preliminar.md") and "10 h/mes" in rd(P1, "05-A6-estimacion-economica-preliminar.md"))
+
+b5_txt = rd(P2, "05-B5-acta-validacion.md")
+chk("G3-P2 B5: acta fechada 2026-12-02 con >= 4 sugerencias y >= 1 rechazada",
+    "2026-12-02" in b5_txt and all(s in b5_txt for s in ("S-01", "S-02", "S-03", "S-04")) and "Rechazada" in b5_txt)
+
+b7_txt = rd(P2, "07-B7-propuesta-v1.1-control-cambios.md")
+chk("G3-P2 B7: v1.1 refleja R7 ($2.280.000), 10 h/mes y pagos 40/30/30",
+    all(k in b7_txt for k in ("R7", "2.280.000", "10 h/mes", "40/30/30")))
 
 b3_txt = rd(P2, "03-B3-propuesta-tecnica-v1.0.md")
 chk("G3-P2 B3: contiene las 12 secciones obligatorias", all(f"## {n}." in b3_txt for n in range(1, 13)))
